@@ -1,0 +1,2266 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Younes Ben El Malih — Fondateur de Nun-Labs. Conception de systèmes web métiers, portails de commande et tableaux de bord de gestion pour PME."
+    />
+    <link rel="canonical" href="https://nun-labs.github.io/studio/" />
+
+    <!-- Open Graph & Social Card Metadata (WhatsApp & LinkedIn) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Nun-Labs" />
+    <meta property="og:url" content="https://nun-labs.github.io/studio/" />
+    <meta
+      property="og:title"
+      content="Younes Ben El Malih | Nun-Labs — Systèmes Web Métiers"
+    />
+    <meta
+      property="og:description"
+      content="Conception d'applications web sur mesure, portails de commande et tableaux de bord de gestion pour cabinets médicaux, restaurants et PME au Maroc."
+    />
+    <meta
+      property="og:image"
+      content="https://nun-labs.github.io/studio/og-preview.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="fr_MA" />
+    <meta property="og:locale:alternate" content="ar_MA" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Younes Ben El Malih | Nun-Labs — Systèmes Web Métiers"
+    />
+    <meta
+      name="twitter:description"
+      content="Conception d'applications web sur mesure, portails de commande et tableaux de bord de gestion pour cabinets médicaux, restaurants et PME au Maroc."
+    />
+    <meta
+      name="twitter:image"
+      content="https://nun-labs.github.io/studio/og-preview.png"
+    />
+
+    <!-- Schema.org JSON-LD Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://nun-labs.github.io/studio/#founder",
+            "name": "Younes Ben El Malih",
+            "alternateName": "يونس بالمليح",
+            "jobTitle": "Founder & Business Web Systems Developer",
+            "worksFor": {
+              "@id": "https://nun-labs.github.io/studio/#organization"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Casablanca",
+              "addressCountry": "MA"
+            },
+            "sameAs": ["https://github.com/Nun-Labs"]
+          },
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://nun-labs.github.io/studio/#organization",
+            "name": "Nun-Labs",
+            "url": "https://nun-labs.github.io/studio/",
+            "logo": "https://nun-labs.github.io/studio/og-preview.png",
+            "image": "https://nun-labs.github.io/studio/og-preview.png",
+            "description": "Ingénierie de systèmes web métiers, portails de commande restauration, tableaux de bord pour cabinets médicaux et architectures Laravel sur mesure pour PME.",
+            "founder": {
+              "@id": "https://nun-labs.github.io/studio/#founder"
+            },
+            "email": "nunlabs.ma@gmail.com",
+            "telephone": "+212661200300",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Casablanca",
+              "addressCountry": "MA"
+            },
+            "areaServed": {
+              "@type": "Country",
+              "name": "Morocco"
+            },
+            "knowsLanguage": ["fr", "ar", "en"]
+          }
+        ]
+      }
+    </script>
+
+    <!-- Nun-Labs Inline SVG Favicon (Harmonized Slate-Blue #0F1E36 + #38BDF8 Border) -->
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='1' y='1' width='30' height='30' rx='7' fill='%230F1E36' stroke='%2338BDF8' stroke-width='1.5'/%3E%3Cpolygon points='16,3.6 19.6,7.2 16,10.8 12.4,7.2' fill='%237DD3FC'/%3E%3Cpath d='M7.5 14.8V18.5C7.5 23.3 11.3 27 16 27C20.7 27 24.5 23.3 24.5 18.5V13.2' fill='none' stroke='%237DD3FC' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E"
+    />
+    <title>Younes Ben El Malih | Nun-Labs — Systèmes Web Métiers</title>
+
+    <!-- Performance: Preconnect -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+
+    <!-- Typography: Plus Jakarta Sans (FR/EN) & Cairo (AR) -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap 5.3.3 CSS & Bootstrap Icons 1.11.3 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <style>
+      :root {
+        --bg-slate-deep: #0f172a;
+        --bg-slate-surface: #1e293b;
+        --bg-slate-elevated: #0b1120;
+        --border-subtle: #334155;
+        --text-crisp: #f1f5f9;
+        --text-muted-slate: #94a3b8;
+        --accent-sky: #38bdf8;
+        --accent-sky-hover: #0ea5e9;
+        --accent-whatsapp: #22c55e;
+        --accent-whatsapp-hover: #16a34a;
+        --font-latin: "Plus Jakarta Sans", sans-serif;
+        --font-arabic: "Cairo", sans-serif;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family: var(--font-latin);
+        background-color: var(--bg-slate-deep);
+        color: var(--text-crisp);
+        line-height: 1.65;
+        overflow-x: clip;
+      }
+
+      html[dir="rtl"] body {
+        font-family: var(--font-arabic);
+      }
+
+      .navbar-custom {
+        background-color: rgba(15, 23, 42, 0.94);
+        backdrop-filter: blur(12px);
+        border-bottom: 1px solid var(--border-subtle);
+      }
+
+      .brand-accent {
+        color: var(--accent-sky);
+      }
+
+      /* Nun-Labs Brand Logo Container & Interactive Hover Glow */
+      .brand-logo-box {
+        width: 34px;
+        height: 34px;
+        border-radius: 9px;
+        background-color: #0f1e36;
+        border: 1px solid rgba(56, 189, 248, 0.4);
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        transition:
+          transform 0.25s ease,
+          border-color 0.25s ease,
+          box-shadow 0.25s ease;
+      }
+
+      .navbar-brand:hover .brand-logo-box {
+        border-color: var(--accent-sky);
+        box-shadow: 0 0 16px rgba(56, 189, 248, 0.32);
+        transform: translateY(-1px);
+      }
+
+      .nun-dot {
+        transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+        transform-origin: 16px 7.2px;
+      }
+
+      .navbar-brand:hover .nun-dot {
+        transform: translateY(-1.5px) scale(1.08);
+      }
+
+      /* Founder Portrait Frame (Subtle Resting Glow) */
+      .founder-portrait-wrap {
+        position: relative;
+        width: 176px;
+        height: 176px;
+        border-radius: 24px;
+        padding: 4px;
+        background: linear-gradient(
+          145deg,
+          rgba(56, 189, 248, 0.65),
+          rgba(51, 65, 85, 0.35)
+        );
+        box-shadow:
+          0 18px 36px -12px rgba(2, 6, 23, 0.75),
+          0 0 24px rgba(56, 189, 248, 0.14);
+        transition:
+          transform 0.28s ease,
+          box-shadow 0.28s ease;
+      }
+
+      .founder-portrait-wrap:hover {
+        transform: translateY(-3px);
+        box-shadow:
+          0 22px 42px -12px rgba(2, 6, 23, 0.85),
+          0 0 30px rgba(56, 189, 248, 0.24);
+      }
+
+      .founder-portrait-img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 20px;
+        display: block;
+        background-color: var(--bg-slate-elevated);
+      }
+
+      .founder-status-pill {
+        background-color: var(--bg-slate-elevated);
+        border: 1px solid var(--border-subtle);
+        color: var(--text-crisp);
+        font-size: 0.75rem;
+        padding: 4px 12px;
+        border-radius: 999px;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+      }
+
+      .surface-card {
+        background-color: var(--bg-slate-surface);
+        border: 1px solid var(--border-subtle);
+        border-radius: 14px;
+        transition:
+          transform 0.22s ease,
+          border-color 0.22s ease,
+          box-shadow 0.22s ease;
+      }
+
+      .surface-card:hover {
+        transform: translateY(-4px);
+        border-color: var(--accent-sky);
+        box-shadow: 0 12px 28px -10px rgba(56, 189, 248, 0.15);
+      }
+
+      /* Hardware-Accelerated Scroll Reveal (Safe Fallback if JS Disabled/Reduced Motion) */
+      @media (prefers-reduced-motion: no-preference) {
+        html.js-reveal-ready .reveal-on-scroll {
+          opacity: 0;
+          transform: translateY(18px);
+          transition:
+            opacity 0.45s cubic-bezier(0.16, 1, 0.3, 1),
+            transform 0.45s cubic-bezier(0.16, 1, 0.3, 1),
+            border-color 0.22s ease,
+            box-shadow 0.22s ease;
+        }
+
+        html.js-reveal-ready .reveal-on-scroll.is-visible {
+          opacity: 1;
+          transform: translateY(0);
+        }
+
+        html.js-reveal-ready .surface-card.reveal-on-scroll.is-visible:hover {
+          transform: translateY(-4px);
+        }
+      }
+
+      /* Logical Icon Spacing (LTR & RTL) */
+      .btn .bi,
+      .badge .bi,
+      h1 .bi,
+      h2 .bi,
+      h3 .bi,
+      .modal-title .bi,
+      footer a .bi {
+        margin-inline-end: 0.45rem;
+      }
+
+      .btn-sky {
+        background: linear-gradient(135deg, #38bdf8 0%, #0ea5e9 100%);
+        color: #0f172a;
+        font-weight: 700;
+        border: none;
+        padding: 0.7rem 1.4rem;
+        border-radius: 999px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        line-height: 1.2;
+        -webkit-font-smoothing: antialiased;
+        transition: all 0.2s ease;
+      }
+
+      .btn-sky:hover {
+        background: linear-gradient(135deg, #7dd3fc 0%, #0284c7 100%);
+        color: #0f172a;
+      }
+
+      .btn-whatsapp-subtle {
+        background: rgba(34, 197, 94, 0.14);
+        border: 1px solid rgba(34, 197, 94, 0.44);
+        color: #f8fafc;
+        font-weight: 700;
+        border-radius: 999px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        line-height: 1.2;
+        -webkit-font-smoothing: antialiased;
+        transition: all 0.2s ease;
+      }
+
+      .btn-whatsapp-subtle .bi {
+        color: #4ade80;
+      }
+
+      .btn-whatsapp-subtle:hover {
+        background: rgba(34, 197, 94, 0.24);
+        border-color: #4ade80;
+        color: #ffffff;
+      }
+
+      .btn-outline-slate {
+        background-color: transparent;
+        color: var(--text-crisp);
+        font-weight: 700;
+        border: 1px solid var(--border-subtle);
+        padding: 0.7rem 1.4rem;
+        border-radius: 999px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        line-height: 1.2;
+        -webkit-font-smoothing: antialiased;
+        transition: all 0.2s ease;
+      }
+
+      .btn-outline-slate:hover {
+        border-color: var(--accent-sky);
+        color: var(--accent-sky);
+      }
+
+      .btn-sm.btn-sky,
+      .btn-sm.btn-outline-slate,
+      .btn-sm.btn-whatsapp-subtle {
+        padding: 0.45rem 1rem;
+      }
+
+      /* Language Switcher Pills (Locked LTR) */
+      .lang-switcher {
+        background-color: var(--bg-slate-elevated);
+        border: 1px solid var(--border-subtle);
+        border-radius: 8px;
+        padding: 2px;
+        display: inline-flex;
+        gap: 2px;
+        direction: ltr;
+      }
+
+      .lang-btn {
+        background: transparent;
+        border: none;
+        color: var(--text-muted-slate);
+        font-size: 0.78rem;
+        font-weight: 700;
+        padding: 4px 9px;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: all 0.18s ease;
+      }
+
+      .lang-btn:hover {
+        color: var(--text-crisp);
+      }
+
+      .lang-btn.active {
+        background-color: var(--accent-sky);
+        color: #0f172a;
+      }
+
+      .text-slate-muted {
+        color: var(--text-muted-slate);
+      }
+
+      .hero-section {
+        background: radial-gradient(
+          circle at top right,
+          rgba(56, 189, 248, 0.09),
+          transparent 48%
+        );
+      }
+
+      @media (min-width: 992px) {
+        html[dir="rtl"] .hero-bio-col {
+          text-align: right;
+        }
+
+        html[dir="rtl"] .hero-bio-col .hero-cta-group {
+          justify-content: flex-start;
+        }
+      }
+
+      .icon-box {
+        width: 48px;
+        height: 48px;
+        background-color: rgba(56, 189, 248, 0.12);
+        color: var(--accent-sky);
+        border-radius: 10px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.4rem;
+      }
+
+      .step-badge {
+        width: 34px;
+        height: 34px;
+        background-color: rgba(56, 189, 248, 0.14);
+        border: 1px solid rgba(56, 189, 248, 0.35);
+        color: var(--accent-sky);
+        border-radius: 8px;
+        font-weight: 800;
+        font-size: 0.85rem;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+      }
+
+      .form-control-slate,
+      .form-select-slate {
+        background-color: var(--bg-slate-elevated);
+        border: 1px solid var(--border-subtle);
+        color: var(--text-crisp);
+        border-radius: 8px;
+        padding: 0.7rem 0.95rem;
+      }
+
+      html[dir="rtl"] .form-select-slate {
+        background-position: left 0.95rem center;
+        padding-right: 1rem;
+        padding-left: 2.5rem;
+      }
+
+      .form-select-slate option {
+        background-color: #0d1526;
+        color: #f8fafc;
+      }
+
+      .form-control-slate:focus,
+      .form-select-slate:focus {
+        background-color: var(--bg-slate-elevated);
+        color: var(--text-crisp);
+        border-color: var(--accent-sky);
+        box-shadow: 0 0 0 0.2rem rgba(56, 189, 248, 0.2);
+      }
+
+      .form-control-slate::placeholder {
+        color: #64748b;
+      }
+
+      .modal-slate .modal-content {
+        background-color: var(--bg-slate-surface);
+        color: var(--text-crisp);
+        border: 1px solid var(--border-subtle);
+        border-radius: 14px;
+      }
+
+      .modal-slate .modal-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.75rem;
+      }
+
+      html[dir="rtl"] .modal-header .btn-close {
+        margin-left: 0;
+        margin-right: auto;
+      }
+
+      .modal-slate .modal-header,
+      .modal-slate .modal-footer {
+        border-color: var(--border-subtle);
+      }
+
+      .mockup-window {
+        background-color: var(--bg-slate-elevated);
+        border: 1px solid var(--border-subtle);
+        border-radius: 10px;
+        padding: 1rem;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 1. TRILINGUAL NAVBAR (FR Default | AR | EN) -->
+    <nav
+      class="navbar navbar-expand-lg navbar-dark navbar-custom sticky-top py-3"
+    >
+      <div class="container">
+        <a
+          class="navbar-brand d-inline-flex align-items-center gap-2 fw-bold fs-4"
+          href="#"
+        >
+          <!-- Nun-Labs Kufic-Geometric "ن" Vector Emblem -->
+          <span class="brand-logo-box">
+            <svg
+              width="21"
+              height="21"
+              viewBox="0 0 32 32"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              role="img"
+              aria-label="Nun-Labs Emblem"
+            >
+              <!-- Kufic Diamond Dot -->
+              <polygon
+                class="nun-dot"
+                points="16,3.4 19.8,7.2 16,11.0 12.2,7.2"
+                fill="#7DD3FC"
+              />
+              <!-- Asymmetric Calligraphic Bowl of Nun -->
+              <path
+                d="M7.5 14.8V18.5C7.5 23.3 11.3 27 16 27C20.7 27 24.5 23.3 24.5 18.5V13.2"
+                stroke="#7DD3FC"
+                stroke-width="4.2"
+                stroke-linecap="round"
+              />
+            </svg>
+          </span>
+          <span>Nun<span class="brand-accent">-Labs</span></span>
+        </a>
+
+        <div class="d-flex align-items-center gap-2 order-lg-3">
+          <!-- 3-Language Switcher -->
+          <div
+            class="lang-switcher"
+            dir="ltr"
+            role="group"
+            aria-label="Language Selector"
+          >
+            <button type="button" class="lang-btn active" data-lang="fr">
+              FR
+            </button>
+            <button type="button" class="lang-btn" data-lang="ar">عربي</button>
+            <button type="button" class="lang-btn" data-lang="en">EN</button>
+          </div>
+
+          <button
+            class="navbar-toggler border-secondary"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNav"
+            aria-controls="mainNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
+
+        <div class="collapse navbar-collapse order-lg-2" id="mainNav">
+          <ul class="navbar-nav mx-auto gap-lg-2">
+            <li class="nav-item">
+              <a class="nav-link text-light" href="#about" data-i18n="nav_about"
+                >À propos</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link text-light"
+                href="#solutions"
+                data-i18n="nav_solutions"
+                >Solutions</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link text-light"
+                href="#roadmap"
+                data-i18n="nav_roadmap"
+                >Feuille de route</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link text-light"
+                href="#process"
+                data-i18n="nav_process"
+                >Méthode</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link text-light"
+                href="#inquiry"
+                data-i18n="nav_contact"
+                >Demander un devis</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- 2. HERO HEADER SECTION (Executive Positioning + Founder Portrait) -->
+    <header
+      class="hero-section py-5 border-bottom border-secondary border-opacity-25"
+    >
+      <div class="container py-md-4">
+        <div class="row align-items-center g-4 g-lg-5">
+          <!-- Founder Portrait Column -->
+          <div
+            class="col-lg-3 d-flex flex-column align-items-center align-items-lg-start text-center text-lg-start"
+          >
+            <div class="founder-portrait-wrap mb-3">
+              <!-- Embedded Cropped WebP Portrait (Self-Contained for CodePen & GitHub) -->
+              <img
+                class="founder-portrait-img"
+                src="data:image/webp;base64,UklGRooOAABXRUJQVlA4IH4OAADwUwCdASrIAMgAPm0wlUekIqSpJ3GroSANiWVtJ/3jEcV7IGx8FbJPxWqrkRpyLetdE0+TVQYUPh2fn+DiWteALMjIa26WKYYrC+aYDj6/3nIySsdhsPJygnlkFWMjBZW870f+UA0YETRqVheTi8KHoUC/dbwWmYIpXfB5oUlwP0CjfCrIDcCkIs66kCllEAUMTbtxY6puNsd+1XOe+A2qa4Dl4eNk5esDkMbQXFJEysIretXLKH5EI3lvsJ5yRauOkS6DVLouMJKl62GCKuH2cUqD86MbMfzZwEEErlTYP6sdlnmiocqOKbmCNhq5qlAsxI82L0fzlb/qM4NL53GGden4MznfQJKIS/aXr6k7j9uSVmHo2j5oWR7m9ih0Ijchs3FlyarVZNbqqtf4JK4a7ccmLBQrYdhJuGCKE77j/b1+B1sGa/fllO2X3pjjPdgiZwN1CgXZ9oB2WTHhyVz9fL25VGKja/QS+EXJaYHbJ5feRvUWgsYlCV29mfiRTEJngPf9fp4Phucw4U4Bu52gHrN8PQ4FzNHN0hSmkUk5UYhgIRXR8se7Marg/nEdOm8Y+Vg/CX0Nav5u1nD9FC0/rGHfezwcx+bdHfd/1B2yNe7X91mRMZVuCkPmiasZ50qUQo8FSQnfxq6LuH8g8hflgRkfqx4Z57ZwzX1FYjEho1q7vGKj0a53K+CCQWmALI2ihfCGQl4NZ5i9dpK7aXmyDuWpCI28BlQAW0X4d67CKMQs4m6M8/Xm3KA6pD3U2p+4SEEC/gFsC92cGZsJvXFqC+lx3TaGHvwjrsy00dEifshOwgZkHHqLjIKI31wqn7Zs9EMo6hc7rL0s/Qk1yU21a4CO+ggZ051wf0WGUF4odeiJ+izsnZuhxZ7sY6h/ZTlALiftgDPwAAD+9NwayO8ScsFwyxZH/8wT/ST+N3JL/+OBx9EOqOnuDuEKEAhh8fW6yXTVrXbIf05orAVzgMSvPN1heH3oX8DO8eDBYMA+MbnskW/X0ER/kexd8X5mGAo8dAPHjRrn+aZkabWuBs27ZX0gyCyVNTdBnmU6hUEVBjziMeiSFt5ds13dWSO0IuNs1tQsa/i3aX0a+7qujWEM+8ObpHSX9Vw3GG/47TKhRo1PmnDbcZvmsbRlP5CckCUAj5uOaZsNzhwqmKh6lHoytTlmdnCiY1Fdqubo29F7jPRpJXEsO1CtR+dBCO1YaoYdUSWW/jG2ej5vnZ2RbtYU9762VNA6ss8bJFQofhDLomQSBCAUhXH6wu08AsKjjh5Ss/wa0kRa6EWMUno1BvXRijgJMC90uS8QtIgkP4yFpSEZyGbgwmx+UBx+WpySjtcKMjx6c0x/5A8oVkjkbfsMghXRCIJbFuLmsTdjS7H4b51yidwQg4ATpWe8fDsUljaJ2279cAyv0y2xY15eWJ7vP1dM1U1zgUacSSTwRajYr5s2/fZXXnkHEikO6yWrX/co06/xXgXK5NV/Sx+k1x91PnmCOo2+PhvuchTjBqR+pmfD1MUOI9Pa6Tj4ZjJn7nKwLPXJi4q2N4QM4sld5eFeF/BzVhuKD0klkLg5X7gfAE4YpONz/uSLfBz9WmGHjM73n437tn6z9cOaA6+WxZ+luYZ/EyjwFYEWLzFJSrKg2bvQqmeu0q7pBwqoFJrlyQVp5MdmNW+1+tQz9wxCyxKENYhsO1eGe7fbs8jDmvSqjM09XpBkEsVXNoljbYNr4OHHAOBf/mCLj7BvzI4KYA5s26M5awJtJMI0femMh75XiwUcjjLbH6Sp5NEeXdE1GLInKclNkrn5afDiKYt7pnx/3RjKKLBCCjYAjdlh/iWZ6PlpuzV+rh16GqR4uom6RvJ/Xj/xmfsEGlXiB1JvmTMs+7XBk1Z5nRLnO29yOIzEsin9gXVplLvz3tYrwY7AnJ4fqz1TQBDDXEryzSUCrqQezvqOkSmg3FPqfn5icggxidlVfa08F4w0yTM0JlcUNBc2pB9TwEgwS7BELK+nXQHw5qmN/W6pFZ+E9nIOZjHA4bKPDlxngD4j6jZrftmKIu5s83tcXWVPxEUtimGWOuR1e/ego2M9w5DFm75zZwy5ec+BV+t7i8PO41nYAwDqzRF+tpq6j7aq0jboUMtKVpEbjXzb+a0sBWMxDMDNM3CV1PwzjYP1yUDrixUyfpadM597+hGdy4iXkbSbBDTJB6n+BAfqjIIOf0gXc2LrfgPmiRyGOKkYrvoDpL3VyOwM8+f2/sxtQGZH6zMQy2vH4aXFYU5ec4aMzbCUL5TSXtHLm+lnrys9M8/fIySvjfQagewjI37RrDakk1uCM16Y78EVrgsiNKdJvnW2iXorc1N5zlVUgDznAgsrr3lAnMvooxrWXBnge0ym0Nas7ei9UaMye2HWfpRJBsgOz9ia5KB9Y/KJ6HhtEuUM7IPt5R2qaXZYegHA9sP8ejAa1QiEtBzg1A3j6uIicODyFtVPpwJOU6+hWBLeqDmSPCRLjohdDJsROX5XQMbYveudNo2Rmd3kKp9WHutlmz9bWpujGhgu8uompmcYY0W0OXKYcVaV8gr3njqSiIqjEISPyC3V/JA9bgy7HlXmiW6edD6qgQTmz4EysDtgcf5nXol5iK+TWe69hK+XAODNBhkVJnr9ZS8izloGJrSlwzZlvtC1+wS83BwkCHnWLXX1saQXjNt/llxU93LhUMz9ydf0IYjQsFVq4puev7peI/62eU0mgm1IJKtBGs0uySKH2DzxADIQWyj83gYfnVjkmMGJPulmhJ07d6Ft4/dcLw6Wt0McAnyxqm8GVQeZyWqokJ73htzgZfBRxLEVA+PdmScWFxhPb9xVXsKlOnbN1VU41pcPeBxYlXt3OmZZ0ZZARK6ftaG75Dmy8711/BBGv1HRGBb01w4DWMbbAZHAwZBMHVEKdfUbtbPNXB9QwNCkH5I0qCOK6Gsf/FN+SKfqU5saQHM6gs/5tHNKLyX8FQLUOqAC63Plk+cAwt2Zp6l+kD/BiG1U8RyvkQ+2Qs5DVF3/bAJpcIovWJoaE/ritirtqjZsxXoZboQy5Vya1rBf3KrwnV0xYaUFaEFA0AmWNpK2cX12qA1S/rJofrHSHW38lzVwRH5NeoblSMUCvsDg5vWWQbHWrf/hdXELJ+yas0fBl1T2tR3jTa10FazLmkYToT/jRZ15/jlZV7r4Hf01GvZNjTpkGfGbQjLQKLCPxXRsC4Wopwh9GUHysCShucHMZmHWDhZDY8JqLQFh9J8XCsbjxdTYAGSh1pIgg0rMQ3c1ErSPQ3IApofXyhPxqTQpLQN3ITgq8xBu6UN3dAJSWoHlYuI26Hu1OcPKI425YBEsssI7THEBTriO/5PBFjithWx16cUgbtg3lxtIbw7RNvjM+zVwkDeGa3ULr0caLvUq32zbB6u5hL7+k/BBdvZgwieaaEXkeIQ+EigTjjMysGnnduoBnwMJJh7DrNhaGF0pMnH5JJd4i2en2VBpjPFj6r2Ewn4xsLjXnwqF6WLIEuAHgT0qFQOeL4E8hLr/7k2StkpJgk4RnqmvSCfMCE2CekUbbqT9wxjJbiPi3QwKy17pD8dyCt8kV7SWY8m9kuMP4WYSnb+4+RNMX7GAK4fIh1HcyC5VUSpFPeEK9PfgY6YXb4OgR7cfStLZRmzJRo5pZPtKiu7rO56SjYIc3uoxNtk/J8UYBe+wOMnNEr39SeygMSenfVt92JgKGONhJ3NC276ipQ8jlvbyHIbONrZsWSYPwMDTBv/aXIr44/UqSrU4/Z9jB/U457z6OP791A8R4xSaTm9IiiB5917ATzp8O8lgvzOwcvrdbzSI57HAxNL8oQg8VwqMs52Hn6CMcoCaXVJOwK7zR+cjZhBbhayRk4VCs3ADEHGUkCWhrHjnF684RwkSysKtOyt1h6kqeG3Z56eULEY8k1P6k3/vLI3fOzBjuU6K5KkokfpgGXppWwkQAnVBIn/ZDddA6sMLTT5mhg8al0H+B3nl5hKfYiHnSwtozZp/vSQfzq5fM9IumRaeFkx2SWkHSpkvn/ZEAiVl4VZKi3wygOSMR3BD+Mftffk1DmTjG9ed7VyPeP9DuI6XsWWxjFtaVAaRoXMkRBMFC2Ns9CT+WOAPlg1j+A9zsxCm0i25doTbtnQDsxrZDIygoh6h1YL2a0sQTSUknUfdBY80TqkChi242n7sZFK36+RWz/8yjjJsO3HOAUCf523iaFmX9a7x3eUXukMLqhcFgbSNxYJuie6/youOh6QLiidGS2sgg349QGZwpqaN2qo3xvEzbNATR8VvRN9IQX3/t4stZY4xHPHasJJKTas6nbjMKScBXG/ywPdvm8xcYh5RhuXmj8nYLulAw8c9EARvdNXU3oF+zWDeVAm/Ol1y0n4NBedr49PFhP7nlnfD2z/6ek/kPoD+dpFrxmURAAPIBoO2TwcnfVLFqk6/3kWUh9jT46vG1ZrDnxn8q9pkweFVS2fn4uldYNm9nmXyF84tKX3FyzjIi8Y0xoRIksgs9Z2Vfj7sqqIEgMu91PwpPjeHaWCN4ztSTuVxr1atxi99PN2g8IO4o1dyqJMbUEmq6T0gqV/jRVBcZddwNpX5J3hBKhlDz8dHjgwCkYX4F3EbYHpiIBq/5Sf+0CXJZ9ZDLrtMgeNaGIgzx1KjsFjl0L8iKFd6sVclutv3/X7b0KhZyaoUY0fBugLu/m9LXZqXuCXXjxXvLuqVpDPKB8U1q+h85uLV6p9axFR5T42MC9JvM0PfhnKi5583PSndIg/xx6XRxNWTq+jclJPWfXBvOV1wd8uyMUZCzT0GWfNPFFT6CLAWvUFqXsSramaXbMGuPCdwjGotXIEid2V1sMQe7LGBtY9evtEkZJQr2C7Hg6v/LHoeEam/cBgA8Of6+LyeLJaQ5ZyEpSNTaa2ocjpMZKV7GavlUOTNgJLgpJb09HyxonpoAA=="
+                alt="Younes Ben El Malih — Fondateur de Nun-Labs"
+                width="176"
+                height="176"
+              />
+            </div>
+            <span class="founder-status-pill">
+              <i class="bi bi-geo-alt-fill brand-accent"></i>
+              <span data-i18n="hero_location">Casablanca, Maroc</span>
+            </span>
+          </div>
+
+          <!-- Executive Bio Column -->
+          <div class="col-lg-9 hero-bio-col">
+            <div
+              id="about"
+              class="d-inline-flex align-items-center gap-2 px-3 py-1 rounded-pill mb-3"
+              style="
+                background-color: rgba(56, 189, 248, 0.1);
+                border: 1px solid rgba(56, 189, 248, 0.3);
+              "
+            >
+              <span
+                class="rounded-circle"
+                style="width: 8px; height: 8px; background-color: #38bdf8"
+              ></span>
+              <small class="fw-semibold brand-accent" data-i18n="hero_badge"
+                >Ingénierie de Systèmes Web Métiers pour PME</small
+              >
+            </div>
+
+            <h1 class="display-4 fw-extrabold mb-2" data-i18n="hero_name">
+              Younes Ben El Malih
+            </h1>
+            <h2 class="h4 fw-semibold text-slate-muted mb-4">
+              <span data-i18n="hero_role_prefix">Fondateur de</span>
+              <span class="text-white">Nun-Labs</span> &nbsp;|&nbsp;
+              <span class="brand-accent" data-i18n="hero_role_title"
+                >Concepteur de Solutions Web &amp; Outils de Gestion</span
+              >
+            </h2>
+
+            <p
+              class="lead text-slate-muted mb-4"
+              style="max-width: 760px"
+              data-i18n="hero_bio"
+            >
+              Je me consacre à la conception d'applications web pragmatiques
+              orientées performance, destinées à remplacer les fichiers Excel
+              dispersés et les tâches manuelles au sein des cabinets médicaux,
+              restaurants et PME — en alliant HTML5, Bootstrap 5, JavaScript,
+              PHP, MySQL et Laravel à l'ingénierie assistée par l'IA.
+            </p>
+
+            <div class="d-flex flex-wrap gap-3 hero-cta-group">
+              <a href="#inquiry" class="btn btn-sky">
+                <i class="bi bi-rocket-takeoff"></i>
+                <span data-i18n="hero_cta_primary"
+                  >Démarrer un projet sur mesure</span
+                >
+              </a>
+              <a href="#solutions" class="btn btn-outline-slate">
+                <span data-i18n="hero_cta_secondary"
+                  >Découvrir les solutions</span
+                >
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- 3. CORE BUSINESS SOLUTIONS -->
+      <section id="solutions" class="py-5">
+        <div class="container py-md-3">
+          <div class="mb-5">
+            <span
+              class="text-uppercase fw-bold small brand-accent"
+              data-i18n="sol_eyebrow"
+              >Domaines d'intervention</span
+            >
+            <h2 class="h2 fw-bold mt-1" data-i18n="sol_title">
+              Solutions Web Métiers
+            </h2>
+            <p class="text-slate-muted mb-0" data-i18n="sol_subtitle">
+              Cliquez sur « Aperçu interactif » pour explorer une maquette
+              fonctionnelle de chaque interface.
+            </p>
+          </div>
+
+          <div class="row g-4">
+            <!-- Card 1 -->
+            <div class="col-md-4">
+              <article
+                class="surface-card reveal-on-scroll p-4 h-100 d-flex flex-column"
+              >
+                <div
+                  class="d-flex justify-content-between align-items-start mb-3"
+                >
+                  <div class="icon-box"><i class="bi bi-shop"></i></div>
+                  <button
+                    type="button"
+                    class="btn btn-sm btn-outline-slate py-1 px-2"
+                    data-bs-toggle="modal"
+                    data-bs-target="#modalRestaurant"
+                  >
+                    <i class="bi bi-eye"></i
+                    ><span data-i18n="btn_preview">Aperçu interactif</span>
+                  </button>
+                </div>
+                <h3 class="h5 fw-bold mb-2" data-i18n="card1_title">
+                  Restauration &amp; Commerce
+                </h3>
+                <p
+                  class="text-slate-muted small flex-grow-1 mb-3"
+                  data-i18n="card1_desc"
+                >
+                  Menus digitaux optimisés pour la conversion, parcours de
+                  réservation fluides et portails de commande en temps réel pour
+                  fidéliser votre clientèle locale.
+                </p>
+                <div class="pt-2 border-top border-secondary border-opacity-25">
+                  <span class="badge bg-dark text-info border border-secondary"
+                    >HTML5</span
+                  >
+                  <span class="badge bg-dark text-info border border-secondary"
+                    >Bootstrap 5</span
+                  >
+                  <span class="badge bg-dark text-info border border-secondary"
+                    >JavaScript</span
+                  >
+                </div>
+              </article>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-md-4">
+              <article
+                class="surface-card reveal-on-scroll p-4 h-100 d-flex flex-column"
+              >
+                <div
+                  class="d-flex justify-content-between align-items-start mb-3"
+                >
+                  <div class="icon-box"><i class="bi bi-heart-pulse"></i></div>
+                  <button
+                    type="button"
+                    class="btn btn-sm btn-outline-slate py-1 px-2"
+                    data-bs-toggle="modal"
+                    data-bs-target="#modalClinic"
+                  >
+                    <i class="bi bi-eye"></i
+                    ><span data-i18n="btn_preview">Aperçu interactif</span>
+                  </button>
+                </div>
+                <h3 class="h5 fw-bold mb-2" data-i18n="card2_title">
+                  Cabinets Médicaux &amp; Tableaux de Bord
+                </h3>
+                <p
+                  class="text-slate-muted small flex-grow-1 mb-3"
+                  data-i18n="card2_desc"
+                >
+                  Interfaces d'administration claires offrant aux dirigeants et
+                  cabinets médicaux une visibilité instantanée sur les
+                  rendez-vous, les stocks et les dossiers clients.
+                </p>
+                <div class="pt-2 border-top border-secondary border-opacity-25">
+                  <span
+                    class="badge bg-dark text-info border border-secondary"
+                    data-i18n="card2_pill1"
+                    >UI/UX Métiers</span
+                  >
+                  <span
+                    class="badge bg-dark text-info border border-secondary"
+                    data-i18n="card2_pill2"
+                    >Gestion d'agenda</span
+                  >
+                  <span
+                    class="badge bg-dark text-info border border-secondary"
+                    data-i18n="card2_pill3"
+                    >Contrôle d'accès</span
+                  >
+                </div>
+              </article>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-md-4">
+              <article
+                class="surface-card reveal-on-scroll p-4 h-100 d-flex flex-column"
+              >
+                <div
+                  class="d-flex justify-content-between align-items-start mb-3"
+                >
+                  <div class="icon-box">
+                    <i class="bi bi-database-gear"></i>
+                  </div>
+                  <button
+                    type="button"
+                    class="btn btn-sm btn-outline-slate py-1 px-2"
+                    data-bs-toggle="modal"
+                    data-bs-target="#modalLaravel"
+                  >
+                    <i class="bi bi-eye"></i
+                    ><span data-i18n="btn_preview">Aperçu interactif</span>
+                  </button>
+                </div>
+                <h3 class="h5 fw-bold mb-2" data-i18n="card3_title">
+                  Architecture Laravel &amp; IA
+                </h3>
+                <p
+                  class="text-slate-muted small flex-grow-1 mb-3"
+                  data-i18n="card3_desc"
+                >
+                  Conception de bases de données MySQL et logique serveur
+                  sécurisée sous PHP 8 et Laravel, accélérée par des flux
+                  d'ingénierie assistés par IA.
+                </p>
+                <div class="pt-2 border-top border-secondary border-opacity-25">
+                  <span class="badge bg-dark text-info border border-secondary"
+                    >PHP 8.3</span
+                  >
+                  <span class="badge bg-dark text-info border border-secondary"
+                    >Laravel 13</span
+                  >
+                  <span class="badge bg-dark text-info border border-secondary"
+                    >MySQL 8.4</span
+                  >
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. LIVE SYSTEMS ROADMAP -->
+      <section id="roadmap" class="py-3 reveal-on-scroll">
+        <div class="container">
+          <div class="surface-card p-4">
+            <div class="mb-3">
+              <h2 class="h6 fw-bold text-uppercase brand-accent mb-1">
+                <i class="bi bi-kanban"></i
+                ><span data-i18n="road_title"
+                  >Feuille de Route des Déploiements</span
+                >
+              </h2>
+              <p class="small text-slate-muted mb-0" data-i18n="road_sub">
+                Systèmes commerciaux Nun-Labs en cours de réalisation :
+              </p>
+            </div>
+
+            <div class="row row-cols-1 row-cols-md-3 g-2">
+              <div class="col">
+                <div
+                  class="bg-dark border border-secondary rounded-3 p-2 px-3 h-100 d-flex align-items-center gap-2 text-light small fw-semibold"
+                >
+                  <span
+                    class="rounded-circle bg-warning flex-shrink-0"
+                    style="width: 8px; height: 8px"
+                  ></span>
+                  <span data-i18n="road_item1"
+                    >01. Portail Restauration (En cours)</span
+                  >
+                </div>
+              </div>
+              <div class="col">
+                <div
+                  class="bg-dark border border-secondary rounded-3 p-2 px-3 h-100 d-flex align-items-center gap-2 text-light small fw-semibold"
+                >
+                  <span
+                    class="rounded-circle bg-info flex-shrink-0"
+                    style="width: 8px; height: 8px"
+                  ></span>
+                  <span data-i18n="road_item2"
+                    >02. Tableau de Bord Cabinet Médical (Planifié)</span
+                  >
+                </div>
+              </div>
+              <div class="col">
+                <div
+                  class="bg-dark border border-secondary rounded-3 p-2 px-3 h-100 d-flex align-items-center gap-2 text-light small fw-semibold"
+                >
+                  <span
+                    class="rounded-circle bg-secondary flex-shrink-0"
+                    style="width: 8px; height: 8px"
+                  ></span>
+                  <span data-i18n="road_item3"
+                    >03. Système de Gestion Laravel (À venir)</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. 3-STEP WORKFLOW & OWNERSHIP GUARANTEE STRIP -->
+      <section id="process" class="py-4">
+        <div class="container">
+          <div class="mb-3">
+            <span
+              class="text-uppercase fw-bold small brand-accent"
+              data-i18n="proc_eyebrow"
+              >Méthodologie &amp; Engagement</span
+            >
+            <h2 class="h4 fw-bold mt-1 mb-0" data-i18n="proc_title">
+              Comment Nous Déployons Votre Système
+            </h2>
+          </div>
+
+          <div class="row g-3">
+            <div class="col-md-4">
+              <div
+                class="surface-card reveal-on-scroll p-3 p-md-4 h-100 d-flex align-items-start gap-3"
+              >
+                <span class="step-badge">01</span>
+                <div>
+                  <h3 class="h6 fw-bold mb-1" data-i18n="proc_step1_title">
+                    Audit &amp; Cadrage Métier
+                  </h3>
+                  <p
+                    class="small text-slate-muted mb-0"
+                    data-i18n="proc_step1_desc"
+                  >
+                    Analyse de vos flux actuels et définition précise des
+                    écrans, rôles et règles de gestion.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div
+                class="surface-card reveal-on-scroll p-3 p-md-4 h-100 d-flex align-items-start gap-3"
+              >
+                <span class="step-badge">02</span>
+                <div>
+                  <h3 class="h6 fw-bold mb-1" data-i18n="proc_step2_title">
+                    Prototype Interactif Rapide
+                  </h3>
+                  <p
+                    class="small text-slate-muted mb-0"
+                    data-i18n="proc_step2_desc"
+                  >
+                    Validation visuelle de l'interface avant le développement
+                    complet de la base de données.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div
+                class="surface-card reveal-on-scroll p-3 p-md-4 h-100 d-flex align-items-start gap-3"
+              >
+                <span class="step-badge">03</span>
+                <div>
+                  <h3 class="h6 fw-bold mb-1" data-i18n="proc_step3_title">
+                    Livraison &amp; Propriété 100%
+                  </h3>
+                  <p
+                    class="small text-slate-muted mb-0"
+                    data-i18n="proc_step3_desc"
+                  >
+                    Déploiement clé en main avec remise intégrale du code
+                    source, de la base MySQL et formation.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. LEAD-CAPTURE FORM WITH DIRECT WHATSAPP & GMAIL DISPATCH -->
+      <section id="inquiry" class="py-5">
+        <div class="container">
+          <div class="row justify-content-center">
+            <div class="col-lg-8">
+              <div class="surface-card reveal-on-scroll p-4 p-md-5">
+                <div class="mb-4">
+                  <span
+                    class="text-uppercase fw-bold small brand-accent"
+                    data-i18n="form_eyebrow"
+                    >Lancer un projet</span
+                  >
+                  <h2 class="h3 fw-bold mt-1" data-i18n="form_title">
+                    Cadrage de Votre Système Web
+                  </h2>
+                  <p class="text-slate-muted small mb-0" data-i18n="form_sub">
+                    Décrivez vos besoins opérationnels ci-dessous pour générer
+                    une fiche de cadrage prête à envoyer via WhatsApp ou Gmail.
+                  </p>
+                </div>
+
+                <form id="leadCaptureForm" novalidate>
+                  <div class="row g-3">
+                    <div class="col-md-6">
+                      <label
+                        for="clientName"
+                        class="form-label small fw-semibold"
+                        data-i18n="lbl_name"
+                        >Nom complet *</label
+                      >
+                      <input
+                        type="text"
+                        id="clientName"
+                        class="form-control form-control-slate"
+                        required
+                        minlength="2"
+                        placeholder="Ex. Dr. Karim Alami"
+                      />
+                    </div>
+
+                    <div class="col-md-6">
+                      <label
+                        for="businessType"
+                        class="form-label small fw-semibold"
+                        data-i18n="lbl_sector"
+                        >Secteur d'activité *</label
+                      >
+                      <select
+                        id="businessType"
+                        class="form-select form-select-slate"
+                        required
+                      >
+                        <option value="Cabinet Médical" data-i18n="opt_clinic">
+                          Cabinet Médical
+                        </option>
+                        <option
+                          value="Restaurant / Café"
+                          data-i18n="opt_restaurant"
+                        >
+                          Restaurant / Café
+                        </option>
+                        <option
+                          value="Commerce / Boutique en ligne"
+                          data-i18n="opt_retail"
+                        >
+                          Commerce / Boutique en ligne
+                        </option>
+                        <option
+                          value="Tableau de bord sur mesure"
+                          data-i18n="opt_custom"
+                        >
+                          Tableau de bord sur mesure
+                        </option>
+                      </select>
+                    </div>
+
+                    <div class="col-md-6">
+                      <label
+                        for="clientWhatsapp"
+                        class="form-label small fw-semibold"
+                        data-i18n="lbl_phone"
+                        >Numéro WhatsApp / Téléphone *</label
+                      >
+                      <input
+                        type="tel"
+                        id="clientWhatsapp"
+                        class="form-control form-control-slate"
+                        required
+                        placeholder="+212 6XX-XXXXXX"
+                      />
+                    </div>
+
+                    <div class="col-md-6">
+                      <label
+                        for="projectTimeline"
+                        class="form-label small fw-semibold"
+                        data-i18n="lbl_timeline"
+                        >Échéance souhaitée</label
+                      >
+                      <select
+                        id="projectTimeline"
+                        class="form-select form-select-slate"
+                      >
+                        <option
+                          value="Prioritaire (2 à 3 semaines)"
+                          data-i18n="opt_urgent"
+                        >
+                          Prioritaire (2 à 3 semaines)
+                        </option>
+                        <option
+                          value="Standard (1 à 2 mois)"
+                          data-i18n="opt_standard"
+                        >
+                          Standard (1 à 2 mois)
+                        </option>
+                        <option
+                          value="Étude et conseil"
+                          data-i18n="opt_planning"
+                        >
+                          Étude et conseil
+                        </option>
+                      </select>
+                    </div>
+
+                    <div class="col-12">
+                      <label
+                        for="projectDetails"
+                        class="form-label small fw-semibold"
+                        data-i18n="lbl_details"
+                        >Processus actuel et fonctionnalités souhaitées *</label
+                      >
+                      <textarea
+                        id="projectDetails"
+                        rows="3"
+                        class="form-control form-control-slate"
+                        required
+                        minlength="10"
+                        placeholder="Précisez les tâches à automatiser (prise de rendez-vous, menu digital, suivi de stock)..."
+                      ></textarea>
+                    </div>
+
+                    <div
+                      class="col-12 pt-2 d-flex flex-wrap align-items-center justify-content-between gap-3"
+                    >
+                      <button type="submit" class="btn btn-sky">
+                        <i class="bi bi-check2-square"></i>
+                        <span data-i18n="btn_generate_brief"
+                          >Préparer la demande</span
+                        >
+                      </button>
+
+                      <button
+                        id="quickCopyEmailBtn"
+                        type="button"
+                        class="btn btn-sm btn-outline-slate"
+                      >
+                        <i class="bi bi-clipboard"></i>
+                        <span>nunlabs.ma@gmail.com</span>
+                      </button>
+                    </div>
+                  </div>
+                </form>
+
+                <!-- Validation Error Alert -->
+                <div
+                  id="formErrorAlert"
+                  class="alert alert-danger mt-3 d-none small"
+                  role="alert"
+                ></div>
+
+                <!-- XSS-Safe Confirmation & Multi-Channel Dispatch -->
+                <div id="formSuccessCard" class="mockup-window mt-4 d-none">
+                  <div
+                    class="d-flex align-items-center gap-2 text-info fw-bold mb-2"
+                  >
+                    <i class="bi bi-shield-check fs-5"></i>
+                    <span data-i18n="brief_ready_title"
+                      >Fiche de cadrage prête pour l'envoi !</span
+                    >
+                  </div>
+                  <pre
+                    id="formattedBriefOutput"
+                    class="small text-light bg-dark p-3 rounded border border-secondary mb-3"
+                    style="white-space: pre-wrap; font-family: inherit"
+                  ></pre>
+                  <div class="d-flex flex-wrap gap-2">
+                    <!-- Direct WhatsApp Web / App Dispatch -->
+                    <a
+                      id="whatsappDispatchBtn"
+                      href="#"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="btn btn-sm btn-whatsapp-subtle"
+                    >
+                      <i class="bi bi-whatsapp"></i>
+                      <span data-i18n="btn_dispatch_whatsapp"
+                        >Envoyer via WhatsApp</span
+                      >
+                    </a>
+                    <!-- Direct Gmail Web Compose Link -->
+                    <a
+                      id="gmailWebDispatchBtn"
+                      href="#"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="btn btn-sm btn-sky"
+                    >
+                      <i class="bi bi-google"></i>
+                      <span data-i18n="btn_dispatch_gmail"
+                        >Envoyer via Gmail</span
+                      >
+                    </a>
+                    <!-- Fallback for mobile mail apps -->
+                    <a
+                      id="defaultMailDispatchBtn"
+                      href="#"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="btn btn-sm btn-outline-slate"
+                    >
+                      <i class="bi bi-envelope"></i>
+                      <span data-i18n="btn_dispatch_app">App Messagerie</span>
+                    </a>
+                    <button
+                      id="copyBriefBtn"
+                      type="button"
+                      class="btn btn-sm btn-outline-slate"
+                    >
+                      <i class="bi bi-clipboard-check"></i>
+                      <span data-i18n="btn_copy_brief">Copier</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 7. FOOTER -->
+    <footer class="mt-4 py-4 border-top border-secondary border-opacity-25">
+      <div class="container">
+        <div
+          class="d-flex flex-column flex-sm-row justify-content-between align-items-center gap-3"
+        >
+          <p class="small text-slate-muted mb-0">
+            &copy; 2026
+            <strong class="text-light">Younes Ben El Malih</strong> /
+            <span class="brand-accent">Nun-Labs</span>.
+            <span data-i18n="footer_rights">Tous droits réservés.</span>
+          </p>
+
+          <div class="d-flex flex-wrap gap-3">
+            <a
+              href="https://github.com/Nun-Labs"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-slate-muted text-decoration-none small"
+            >
+              <i class="bi bi-github"></i>GitHub
+            </a>
+            <a
+              href="https://wa.me/212661200300"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-slate-muted text-decoration-none small"
+            >
+              <i class="bi bi-whatsapp"></i>WhatsApp
+            </a>
+            <a
+              href="https://mail.google.com/mail/?view=cm&fs=1&to=nunlabs.ma@gmail.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-slate-muted text-decoration-none small"
+            >
+              <i class="bi bi-envelope"></i>nunlabs.ma@gmail.com
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- 8. INTERACTIVE SOLUTION PREVIEW MODALS (100% Trilingual + Modal-to-Form Bridge) -->
+    <!-- Modal 1: Restaurant -->
+    <div
+      class="modal fade modal-slate"
+      id="modalRestaurant"
+      tabindex="-1"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title fw-bold">
+              <i class="bi bi-shop brand-accent"></i
+              ><span data-i18n="card1_title">Restauration &amp; Commerce</span>
+            </h5>
+            <button
+              type="button"
+              class="btn-close btn-close-white"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <div class="mockup-window mb-3">
+              <div
+                class="d-flex justify-content-between align-items-center border-bottom border-secondary pb-2 mb-2"
+              >
+                <span class="badge bg-success" data-i18n="m1_order"
+                  >Commande #104</span
+                >
+                <small class="text-slate-muted" data-i18n="m1_table"
+                  >Table 04 • Menu QR</small
+                >
+              </div>
+              <div class="d-flex justify-content-between small py-1">
+                <span data-i18n="m1_item1">2x Menu Tajine Signature</span>
+                <span class="fw-bold text-info">180 MAD</span>
+              </div>
+              <div class="d-flex justify-content-between small py-1">
+                <span data-i18n="m1_item2">1x Citronnade Menthe Fraîche</span>
+                <span class="fw-bold text-info">25 MAD</span>
+              </div>
+              <div
+                class="border-top border-secondary mt-2 pt-2 d-flex justify-content-between fw-bold"
+              >
+                <span data-i18n="m1_total">Total</span>
+                <span class="brand-accent">205 MAD</span>
+              </div>
+            </div>
+            <p class="small text-slate-muted mb-0" data-i18n="modal1_note">
+              Commande directe par QR code, suivi de préparation en cuisine et
+              export comptable journalier.
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-sm btn-sky modal-bridge-btn"
+              data-sector-value="Restaurant / Café"
+            >
+              <i class="bi bi-rocket-takeoff"></i>
+              <span data-i18n="modal_cta_similar"
+                >Demander un système similaire</span
+              >
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 2: Clinic -->
+    <div
+      class="modal fade modal-slate"
+      id="modalClinic"
+      tabindex="-1"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title fw-bold">
+              <i class="bi bi-heart-pulse brand-accent"></i
+              ><span data-i18n="card2_title"
+                >Cabinets Médicaux &amp; Tableaux de Bord</span
+              >
+            </h5>
+            <button
+              type="button"
+              class="btn-close btn-close-white"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <div class="mockup-window mb-3">
+              <div class="row g-2 text-center mb-3">
+                <div class="col-4">
+                  <div class="p-2 bg-dark rounded border border-secondary">
+                    <div class="fw-bold text-info">18</div>
+                    <small class="text-slate-muted" data-i18n="m2_kpi1"
+                      >RDV Jour</small
+                    >
+                  </div>
+                </div>
+                <div class="col-4">
+                  <div class="p-2 bg-dark rounded border border-secondary">
+                    <div class="fw-bold text-warning">3</div>
+                    <small class="text-slate-muted" data-i18n="m2_kpi2"
+                      >En attente</small
+                    >
+                  </div>
+                </div>
+                <div class="col-4">
+                  <div class="p-2 bg-dark rounded border border-secondary">
+                    <div class="fw-bold text-success">15</div>
+                    <small class="text-slate-muted" data-i18n="m2_kpi3"
+                      >Clôturés</small
+                    >
+                  </div>
+                </div>
+              </div>
+              <div
+                class="small d-flex justify-content-between align-items-center py-1 border-bottom border-secondary"
+              >
+                <span data-i18n="m2_row1"
+                  >09:30 — Dossier #409 (Consultation)</span
+                >
+                <span class="badge bg-info text-dark" data-i18n="m2_status1"
+                  >Confirmé</span
+                >
+              </div>
+              <div
+                class="small d-flex justify-content-between align-items-center pt-2"
+              >
+                <span data-i18n="m2_row2">10:15 — Dossier #410 (Contrôle)</span>
+                <span class="badge bg-warning text-dark" data-i18n="m2_status2"
+                  >Accueil</span
+                >
+              </div>
+            </div>
+            <p class="small text-slate-muted mb-0" data-i18n="modal2_note">
+              Gestion des accès par rôle (médecin / secrétariat) avec détection
+              automatique des conflits horaires.
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-sm btn-sky modal-bridge-btn"
+              data-sector-value="Cabinet Médical"
+            >
+              <i class="bi bi-rocket-takeoff"></i>
+              <span data-i18n="modal_cta_similar"
+                >Demander un système similaire</span
+              >
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 3: Laravel -->
+    <div
+      class="modal fade modal-slate"
+      id="modalLaravel"
+      tabindex="-1"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title fw-bold">
+              <i class="bi bi-database-gear brand-accent"></i
+              ><span data-i18n="card3_title"
+                >Architecture Laravel &amp; IA</span
+              >
+            </h5>
+            <button
+              type="button"
+              class="btn-close btn-close-white"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <div class="mockup-window mb-3 small">
+              <div class="mb-2">
+                <span class="badge bg-primary me-1" data-i18n="m3_b1_tag"
+                  >1. Sécurité</span
+                >
+                <span data-i18n="m3_b1_txt"
+                  >Protection CSRF, chiffrement des accès &amp; politiques de
+                  rôles</span
+                >
+              </div>
+              <div class="mb-2">
+                <span class="badge bg-info text-dark me-1" data-i18n="m3_b2_tag"
+                  >2. Données</span
+                >
+                <span data-i18n="m3_b2_txt"
+                  >Base MySQL 8.4 normalisée avec sauvegardes automatisées</span
+                >
+              </div>
+              <div>
+                <span class="badge bg-success me-1" data-i18n="m3_b3_tag"
+                  >3. Flux IA</span
+                >
+                <span data-i18n="m3_b3_txt"
+                  >Synthèse intelligente des demandes et routage
+                  prioritaire</span
+                >
+              </div>
+            </div>
+            <p class="small text-slate-muted mb-0" data-i18n="modal3_note">
+              Architecture PHP 8.3 &amp; Laravel 13 conçue pour la pérennité, la
+              rapidité et l'indépendance technique.
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-sm btn-sky modal-bridge-btn"
+              data-sector-value="Tableau de bord sur mesure"
+            >
+              <i class="bi bi-rocket-takeoff"></i>
+              <span data-i18n="modal_cta_similar"
+                >Demander un système similaire</span
+              >
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bootstrap 5.3.3 JS Bundle -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      defer
+    ></script>
+
+    <!-- Trilingual Dictionary, Language Persistence, Scroll Reveal & Form Logic -->
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        // Centralized Nun-Labs Contact Configuration
+        const NUNLABS_CONFIG = {
+          whatsappNumber: "212661200300",
+          email: "nunlabs.ma@gmail.com",
+        };
+
+        const SUPPORTED_LANGS = ["fr", "ar", "en"];
+        const LANG_STORAGE_KEY = "nunlabs_preferred_lang";
+
+        const i18n = {
+          fr: {
+            dir: "ltr",
+            page_title: "Younes Ben El Malih | Nun-Labs — Systèmes Web Métiers",
+            nav_about: "À propos",
+            nav_solutions: "Solutions",
+            nav_roadmap: "Feuille de route",
+            nav_process: "Méthode",
+            nav_contact: "Demander un devis",
+            hero_badge: "Ingénierie de Systèmes Web Métiers pour PME",
+            hero_location: "Casablanca, Maroc",
+            hero_name: "Younes Ben El Malih",
+            hero_role_prefix: "Fondateur de",
+            hero_role_title: "Concepteur de Solutions Web & Outils de Gestion",
+            hero_bio:
+              "Je me consacre à la conception d'applications web pragmatiques orientées performance, destinées à remplacer les fichiers Excel dispersés et les tâches manuelles au sein des cabinets médicaux, restaurants et PME — en alliant HTML5, Bootstrap 5, JavaScript, PHP, MySQL et Laravel à l'ingénierie assistée par l'IA.",
+            hero_cta_primary: "Démarrer un projet sur mesure",
+            hero_cta_secondary: "Découvrir les solutions",
+            sol_eyebrow: "Domaines d'intervention",
+            sol_title: "Solutions Web Métiers",
+            sol_subtitle:
+              "Cliquez sur « Aperçu interactif » pour explorer une maquette fonctionnelle de chaque interface.",
+            btn_preview: "Aperçu interactif",
+            modal_cta_similar: "Demander un système similaire",
+            card1_title: "Restauration & Commerce",
+            card1_desc:
+              "Menus digitaux optimisés pour la conversion, parcours de réservation fluides et portails de commande en temps réel pour fidéliser votre clientèle locale.",
+            card2_title: "Cabinets Médicaux & Tableaux de Bord",
+            card2_desc:
+              "Interfaces d'administration claires offrant aux dirigeants et cabinets médicaux une visibilité instantanée sur les rendez-vous, les stocks et les dossiers clients.",
+            card2_pill1: "UI/UX Métiers",
+            card2_pill2: "Gestion d'agenda",
+            card2_pill3: "Contrôle d'accès",
+            card3_title: "Architecture Laravel & IA",
+            card3_desc:
+              "Conception de bases de données MySQL et logique serveur sécurisée sous PHP 8 et Laravel, accélérée par des flux d'ingénierie assistés par IA.",
+            road_title: "Feuille de Route des Déploiements",
+            road_sub: "Systèmes commerciaux Nun-Labs en cours de réalisation :",
+            road_item1: "01. Portail Restauration (En cours)",
+            road_item2: "02. Tableau de Bord Cabinet Médical (Planifié)",
+            road_item3: "03. Système de Gestion Laravel (À venir)",
+            proc_eyebrow: "Méthodologie & Engagement",
+            proc_title: "Comment Nous Déployons Votre Système",
+            proc_step1_title: "Audit & Cadrage Métier",
+            proc_step1_desc:
+              "Analyse de vos flux actuels et définition précise des écrans, rôles et règles de gestion.",
+            proc_step2_title: "Prototype Interactif Rapide",
+            proc_step2_desc:
+              "Validation visuelle de l'interface avant le développement complet de la base de données.",
+            proc_step3_title: "Livraison & Propriété 100%",
+            proc_step3_desc:
+              "Déploiement clé en main avec remise intégrale du code source, de la base MySQL et formation.",
+            form_eyebrow: "Lancer un projet",
+            form_title: "Cadrage de Votre Système Web",
+            form_sub:
+              "Décrivez vos besoins opérationnels ci-dessous pour générer une fiche de cadrage prête à envoyer via WhatsApp ou Gmail.",
+            lbl_name: "Nom complet *",
+            ph_name: "Ex. Dr. Karim Alami",
+            lbl_sector: "Secteur d'activité *",
+            opt_clinic: "Cabinet Médical",
+            opt_restaurant: "Restaurant / Café",
+            opt_retail: "Commerce / Boutique en ligne",
+            opt_custom: "Tableau de bord sur mesure",
+            lbl_phone: "Numéro WhatsApp / Téléphone *",
+            ph_phone: "+212 6XX-XXXXXX",
+            lbl_timeline: "Échéance souhaitée",
+            opt_urgent: "Prioritaire (2 à 3 semaines)",
+            opt_standard: "Standard (1 à 2 mois)",
+            opt_planning: "Étude et conseil",
+            lbl_details: "Processus actuel et fonctionnalités souhaitées *",
+            ph_details:
+              "Précisez les tâches à automatiser (prise de rendez-vous, menu digital, suivi de stock)...",
+            btn_generate_brief: "Préparer la demande",
+            brief_ready_title: "Fiche de cadrage prête pour l'envoi !",
+            btn_dispatch_whatsapp: "Envoyer via WhatsApp",
+            btn_dispatch_gmail: "Envoyer via Gmail",
+            btn_dispatch_app: "App Messagerie",
+            btn_copy_brief: "Copier",
+            copied_feedback: "Copié !",
+            footer_rights: "Tous droits réservés.",
+            m1_order: "Commande #104",
+            m1_table: "Table 04 • Menu QR",
+            m1_item1: "2x Menu Tajine Signature",
+            m1_item2: "1x Citronnade Menthe Fraîche",
+            m1_total: "Total",
+            modal1_note:
+              "Commande directe par QR code, suivi de préparation en cuisine et export comptable journalier.",
+            m2_kpi1: "RDV Jour",
+            m2_kpi2: "En attente",
+            m2_kpi3: "Clôturés",
+            m2_row1: "09:30 — Dossier #409 (Consultation)",
+            m2_status1: "Confirmé",
+            m2_row2: "10:15 — Dossier #410 (Contrôle)",
+            m2_status2: "Accueil",
+            modal2_note:
+              "Gestion des accès par rôle (médecin / secrétariat) avec détection automatique des conflits horaires.",
+            m3_b1_tag: "1. Sécurité",
+            m3_b1_txt:
+              "Protection CSRF, chiffrement des accès & politiques de rôles",
+            m3_b2_tag: "2. Données",
+            m3_b2_txt:
+              "Base MySQL 8.4 normalisée avec sauvegardes automatisées",
+            m3_b3_tag: "3. Flux IA",
+            m3_b3_txt:
+              "Synthèse intelligente des demandes et routage prioritaire",
+            modal3_note:
+              "Architecture PHP 8.3 & Laravel 13 conçue pour la pérennité, la rapidité et l'indépendance technique.",
+            err_name:
+              "Veuillez saisir votre nom complet (2 caractères minimum).",
+            err_phone:
+              "Veuillez saisir un numéro WhatsApp ou téléphone valide (ex. +212 6XX-XXXXXX).",
+            err_details:
+              "Veuillez décrire vos besoins opérationnels en 10 caractères minimum.",
+            email_subject_prefix: "Nun-Labs — Projet",
+            brief_header: "NUN-LABS — DEMANDE DE PROJET (FR)",
+            brief_lbl_client: "Client",
+            brief_lbl_sector: "Secteur",
+            brief_lbl_phone: "WhatsApp",
+            brief_lbl_timeline: "Échéance",
+            brief_lbl_details: "Besoins",
+          },
+          ar: {
+            dir: "rtl",
+            page_title: "يونس بالمليح | Nun-Labs — هندسة أنظمة الويب المؤسسية",
+            nav_about: "نبذة عني",
+            nav_solutions: "الحلول البرمجية",
+            nav_roadmap: "خارطة المشاريع",
+            nav_process: "منهجية العمل",
+            nav_contact: "اطلب نظامك",
+            hero_badge: "هندسة أنظمة الويب المؤسسية للشركات الصغيرة والمتوسطة",
+            hero_location: "الدار البيضاء، المغرب",
+            hero_name: "يونس بالمليح",
+            hero_role_prefix: "مؤسس",
+            hero_role_title: "مطور أنظمة الويب التجارية ولوحات التحكم الإدارية",
+            hero_bio:
+              "أركز على تصميم وتطوير أنظمة ويب عملية موجهة لرفع كفاءة التشغيل، تستبدل الجداول المبعثرة والعمل اليدوي في العيادات الطبية والمطاعم والشركات الصغيرة والمتوسطة — بالجمع بين HTML5 و Bootstrap 5 و JavaScript و PHP و MySQL و Laravel ومنهجيات الهندسة المدعومة بالذكاء الاصطناعي.",
+            hero_cta_primary: "ابدأ مشروعك المخصص",
+            hero_cta_secondary: "استكشف الحلول",
+            sol_eyebrow: "مجالات التخصص",
+            sol_title: "الحلول البرمجية للأعمال",
+            sol_subtitle:
+              "اضغط على «معاينة تفاعلية» لاستعراض نموذج عملي لواجهة كل نظام.",
+            btn_preview: "معاينة تفاعلية",
+            modal_cta_similar: "اطلب نظاماً مشابهاً",
+            card1_title: "أنظمة المطاعم والتجارة",
+            card1_desc:
+              "قوائم رقمية عالية التحويل، مسارات حجز سلسة، وبوابات إدارة طلبات لحظية مصممة لتحويل الزوار إلى عملاء دائمين.",
+            card2_title: "العيادات الطبية ولوحات التحكم",
+            card2_desc:
+              "واجهات إدارة واضحة تمنح مديري العيادات وأصحاب المشاريع رؤية فورية للمواعيد، المخزون، وسجلات العملاء المنظمة.",
+            card2_pill1: "واجهات UI/UX مخصصة",
+            card2_pill2: "إدارة المواعيد",
+            card2_pill3: "التحكم في الصلاحيات",
+            card3_title: "هندسة Laravel والذكاء الاصطناعي",
+            card3_desc:
+              "تصميم قواعد بيانات MySQL ومنطق خادم آمن بـ PHP 8 و Laravel، مدعوماً بتدفقات عمل ذكية لتسريع الإنجاز وضمان الجودة.",
+            road_title: "خارطة إطلاق الأنظمة",
+            road_sub: "مشاريع Nun-Labs التجارية قيد التطوير والتنفيذ:",
+            road_item1: "01. بوابة طلبات المطاعم (قيد التنفيذ)",
+            road_item2: "02. لوحة إدارة العيادات الطبية (مخطط له)",
+            road_item3: "03. نظام إدارة متكامل بـ Laravel (قادم)",
+            proc_eyebrow: "منهجية التنفيذ والالتزام",
+            proc_title: "كيف نبني ونسلّم نظامك البرمجي",
+            proc_step1_title: "تحليل سير العمل والتحديد",
+            proc_step1_desc:
+              "فحص عملياتك الحالية وتحديد الشاشات والصلاحيات وقواعد التشغيل بدقة.",
+            proc_step2_title: "نموذج أولي تفاعلي سريع",
+            proc_step2_desc:
+              "معاينة واعتماد تجربة الاستخدام بصرياً قبل برمجة قاعدة البيانات الكاملة.",
+            proc_step3_title: "تسليم كامل وملكية 100%",
+            proc_step3_desc:
+              "تسليم النظام جاهزاً للعمل مع كامل الكود المصدري وقاعدة بيانات MySQL والتدريب.",
+            form_eyebrow: "ابدأ مشروعك",
+            form_title: "تحديد متطلبات نظامك البرمجي",
+            form_sub:
+              "اشرح سير عملك الحالي أدناه لتجهيز ملخص تقني جاهز للإرسال المباشر عبر WhatsApp أو Gmail.",
+            lbl_name: "الاسم الكامل *",
+            ph_name: "مثال: د. كريم العلمي",
+            lbl_sector: "القطاع التجاري *",
+            opt_clinic: "العيادات الطبية",
+            opt_restaurant: "مطعم / مقهى",
+            opt_retail: "متجر / تجارة إلكترونية",
+            opt_custom: "لوحة تحكم إدارية مخصصة",
+            lbl_phone: "رقم الواتساب أو الهاتف *",
+            ph_phone: "+212 6XX-XXXXXX",
+            lbl_timeline: "الإطار الزمني المستهدف",
+            opt_urgent: "عاجل (أسبوعان إلى 3 أسابيع)",
+            opt_standard: "قياسي (شهر إلى شهرين)",
+            opt_planning: "دراسة واستشارة تقنية",
+            lbl_details: "سير العمل الحالي والوظائف المطلوبة *",
+            ph_details:
+              "حدد العمليات التي ترغب في أتمتتها (حجز المواعيد، قائمة رقمية، تتبع المخزون)...",
+            btn_generate_brief: "تجهيز ملخص الطلب",
+            brief_ready_title: "تم تجهيز ملخص مشروعك بنجاح!",
+            btn_dispatch_whatsapp: "إرسال عبر WhatsApp",
+            btn_dispatch_gmail: "إرسال عبر Gmail",
+            btn_dispatch_app: "تطبيق البريد",
+            btn_copy_brief: "نسخ الملخص",
+            copied_feedback: "تم النسخ!",
+            footer_rights: "جميع الحقوق محفوظة.",
+            m1_order: "طلب رقم #104",
+            m1_table: "طاولة 04 • قائمة QR",
+            m1_item1: "2x طاجين خاص (Signature)",
+            m1_item2: "1x عصير ليمون بالنعناع الطازج",
+            m1_total: "المجموع",
+            modal1_note:
+              "يشمل الطلب المباشر عبر رمز QR، شاشة متابعة المطبخ، وتصدير التقارير المالية اليومية.",
+            m2_kpi1: "مواعيد اليوم",
+            m2_kpi2: "في الانتظار",
+            m2_kpi3: "مكتملة",
+            m2_row1: "09:30 — ملف #409 (استشارة طبية)",
+            m2_status1: "مؤكد",
+            m2_row2: "10:15 — ملف #410 (مراقبة)",
+            m2_status2: "بالاستقبال",
+            modal2_note:
+              "إدارة الصلاحيات حسب الدور (طبيب / استقبال) مع منع تضارب المواعيد تلقائياً.",
+            m3_b1_tag: "1. الأمان",
+            m3_b1_txt: "حماية CSRF، تشفير الصلاحيات وسياسات الوصول الدقيقة",
+            m3_b2_tag: "2. البيانات",
+            m3_b2_txt: "قاعدة بيانات MySQL 8.4 مهيكلة مع نسخ احتياطي آلي",
+            m3_b3_tag: "3. تدفقات AI",
+            m3_b3_txt: "تلخيص ذكي للطلبات وتوجيه الأولويات تلقائياً",
+            modal3_note:
+              "بنية PHP 8.3 و Laravel 13 مصممة للاستقرار والسرعة وقابلية التوسع دون قيود.",
+            err_name: "يرجى إدخال الاسم الكامل (حرفان على الأقل).",
+            err_phone:
+              "يرجى إدخال رقم واتساب أو هاتف صحيح (مثال: +212 6XX-XXXXXX).",
+            err_details: "يرجى وصف متطلبات مشروعك في 10 أحرف على الأقل.",
+            email_subject_prefix: "Nun-Labs — مشروع",
+            brief_header: "NUN-LABS — طلب تطوير نظام ويب (AR)",
+            brief_lbl_client: "العميل",
+            brief_lbl_sector: "القطاع",
+            brief_lbl_phone: "الواتساب",
+            brief_lbl_timeline: "الإطار الزمني",
+            brief_lbl_details: "المتطلبات",
+          },
+          en: {
+            dir: "ltr",
+            page_title: "Younes Ben El Malih | Nun-Labs — Business Web Systems",
+            nav_about: "About",
+            nav_solutions: "Solutions",
+            nav_roadmap: "Roadmap",
+            nav_process: "Process",
+            nav_contact: "Request Quote",
+            hero_badge: "Business Web Systems Engineering for SMEs",
+            hero_location: "Casablanca, Morocco",
+            hero_name: "Younes Ben El Malih",
+            hero_role_prefix: "Founder of",
+            hero_role_title:
+              "Business Web Systems & Operations Tools Developer",
+            hero_bio:
+              "I focus on engineering pragmatic, performance-driven web applications designed to replace scattered spreadsheets and manual workflows in doctor's offices, restaurants, and SMEs—combining HTML5, Bootstrap 5, JavaScript, PHP, MySQL, and Laravel with AI-assisted engineering.",
+            hero_cta_primary: "Start a Custom Project",
+            hero_cta_secondary: "Explore Solutions",
+            sol_eyebrow: "Core Capabilities",
+            sol_title: "Business Web Solutions",
+            sol_subtitle:
+              'Click "Interactive Preview" on any card to inspect a functional layout mockup.',
+            btn_preview: "Interactive Preview",
+            modal_cta_similar: "Request a Similar System",
+            card1_title: "Hospitality & Retail Systems",
+            card1_desc:
+              "Conversion-focused digital menus, streamlined booking flows, and real-time order portals built to turn local traffic into repeat customers.",
+            card2_title: "Doctor's Office & Admin Dashboards",
+            card2_desc:
+              "Clear administrative interfaces giving doctor's offices and business owners instant visibility into appointments, inventory, and client records.",
+            card2_pill1: "Business UI/UX",
+            card2_pill2: "Appointment Scheduling",
+            card2_pill3: "Access Control",
+            card3_title: "Laravel & AI Architecture",
+            card3_desc:
+              "Normalized MySQL databases and secure server logic built with PHP 8 and Laravel, accelerated by AI-assisted engineering workflows.",
+            road_title: "Deployment Roadmap",
+            road_sub:
+              "Nun-Labs commercial systems currently in active development:",
+            road_item1: "01. Restaurant Ordering Portal (In Progress)",
+            road_item2: "02. Doctor's Office Dashboard (Planned)",
+            road_item3: "03. Laravel Management System (Upcoming)",
+            proc_eyebrow: "Delivery Workflow & Ownership",
+            proc_title: "How We Build & Deploy Your System",
+            proc_step1_title: "Workflow Audit & Scoping",
+            proc_step1_desc:
+              "Mapping your current operations and defining exact screens, user roles, and business rules.",
+            proc_step2_title: "Rapid Interactive Prototype",
+            proc_step2_desc:
+              "Visual interface validation before full database and backend engineering begins.",
+            proc_step3_title: "Turnkey Handover & 100% Ownership",
+            proc_step3_desc:
+              "Production deployment with full source code, MySQL database ownership, and team onboarding.",
+            form_eyebrow: "Start a Project",
+            form_title: "Scope Your Web System",
+            form_sub:
+              "Describe your operational workflow below to generate a structured project brief ready to send via WhatsApp or Gmail.",
+            lbl_name: "Full Name *",
+            ph_name: "e.g., Dr. Karim Alami",
+            lbl_sector: "Business Sector *",
+            opt_clinic: "Doctor's Office",
+            opt_restaurant: "Restaurant / Cafe",
+            opt_retail: "Retail / E-Commerce Store",
+            opt_custom: "Custom Admin Dashboard",
+            lbl_phone: "WhatsApp / Phone Number *",
+            ph_phone: "+212 6XX-XXXXXX",
+            lbl_timeline: "Target Timeline",
+            opt_urgent: "Priority (2 to 3 Weeks)",
+            opt_standard: "Standard (1 to 2 Months)",
+            opt_planning: "Scoping & Consultation",
+            lbl_details: "Current Workflow & Desired Features *",
+            ph_details:
+              "Specify processes to automate (appointment scheduling, digital menu, inventory tracking)...",
+            btn_generate_brief: "Prepare Project Brief",
+            brief_ready_title: "Your structured project brief is ready!",
+            btn_dispatch_whatsapp: "Send via WhatsApp",
+            btn_dispatch_gmail: "Send via Gmail",
+            btn_dispatch_app: "Mail App",
+            btn_copy_brief: "Copy Brief",
+            copied_feedback: "Copied!",
+            footer_rights: "All rights reserved.",
+            m1_order: "Order #104",
+            m1_table: "Table 04 • QR Menu",
+            m1_item1: "2x Signature Tagine Menu",
+            m1_item2: "1x Fresh Mint Lemonade",
+            m1_total: "Total",
+            modal1_note:
+              "Includes QR table ordering, kitchen preparation queue, and daily revenue export.",
+            m2_kpi1: "Today Appts",
+            m2_kpi2: "Waiting",
+            m2_kpi3: "Completed",
+            m2_row1: "09:30 — Record #409 (Consultation)",
+            m2_status1: "Confirmed",
+            m2_row2: "10:15 — Record #410 (Follow-up)",
+            m2_status2: "Reception",
+            modal2_note:
+              "Role-based access control (doctor / reception) with automated scheduling conflict checks.",
+            m3_b1_tag: "1. Security",
+            m3_b1_txt:
+              "CSRF protection, encrypted credentials & role-based policies",
+            m3_b2_tag: "2. Data Layer",
+            m3_b2_txt: "Normalized MySQL 8.4 database with automated backups",
+            m3_b3_tag: "3. AI Workflows",
+            m3_b3_txt: "Intelligent request summarization and priority routing",
+            modal3_note:
+              "PHP 8.3 & Laravel 13 architecture engineered for long-term stability, speed, and full ownership.",
+            err_name: "Please enter your full name (at least 2 characters).",
+            err_phone:
+              "Please enter a valid WhatsApp or phone number (e.g., +212 6XX-XXXXXX).",
+            err_details:
+              "Please describe your desired features in at least 10 characters.",
+            email_subject_prefix: "Nun-Labs — Project",
+            brief_header: "NUN-LABS — PROJECT INQUIRY (EN)",
+            brief_lbl_client: "Client",
+            brief_lbl_sector: "Sector",
+            brief_lbl_phone: "WhatsApp",
+            brief_lbl_timeline: "Timeline",
+            brief_lbl_details: "Requirements",
+          },
+        };
+
+        let currentLang = "fr";
+        let currentAlertKey = null;
+        let isBriefCopied = false;
+        let briefCopyTimer = null;
+        let isEmailCopied = false;
+        let emailCopyTimer = null;
+
+        const langButtons = document.querySelectorAll(".lang-btn");
+        const stickyNavbar = document.querySelector(".navbar-custom");
+        const mainNavEl = document.getElementById("mainNav");
+
+        // Form & Brief References
+        const leadForm = document.getElementById("leadCaptureForm");
+        const businessTypeSelect = document.getElementById("businessType");
+        const inquirySection = document.getElementById("inquiry");
+        const errorAlert = document.getElementById("formErrorAlert");
+        const successCard = document.getElementById("formSuccessCard");
+        const briefOutput = document.getElementById("formattedBriefOutput");
+        const whatsappDispatchBtn = document.getElementById(
+          "whatsappDispatchBtn",
+        );
+        const gmailDispatchBtn = document.getElementById("gmailWebDispatchBtn");
+        const defaultMailDispatchBtn = document.getElementById(
+          "defaultMailDispatchBtn",
+        );
+        const copyBriefBtn = document.getElementById("copyBriefBtn");
+        const quickCopyEmailBtn = document.getElementById("quickCopyEmailBtn");
+
+        function smoothScrollToTarget(targetEl) {
+          if (!targetEl) return;
+          const navOffset = stickyNavbar ? stickyNavbar.offsetHeight + 12 : 84;
+          const top =
+            targetEl.getBoundingClientRect().top + window.scrollY - navOffset;
+          window.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
+        }
+
+        function renderCopyBriefButton() {
+          const dict = i18n[currentLang];
+          if (isBriefCopied) {
+            copyBriefBtn.innerHTML = `<i class="bi bi-check-circle" style="color: #4ADE80;"></i><span>${dict.copied_feedback}</span>`;
+          } else {
+            copyBriefBtn.innerHTML = `<i class="bi bi-clipboard-check"></i><span>${dict.btn_copy_brief}</span>`;
+          }
+        }
+
+        function renderQuickCopyEmailButton() {
+          const dict = i18n[currentLang];
+          if (isEmailCopied) {
+            quickCopyEmailBtn.innerHTML = `<i class="bi bi-check-circle" style="color: #4ADE80;"></i><span>${dict.copied_feedback}</span>`;
+          } else {
+            quickCopyEmailBtn.innerHTML = `<i class="bi bi-clipboard"></i><span>${NUNLABS_CONFIG.email}</span>`;
+          }
+        }
+
+        function getInitialLanguage() {
+          try {
+            const urlParams = new URLSearchParams(window.location.search);
+            const queryLang = (urlParams.get("lang") || "")
+              .toLowerCase()
+              .trim();
+            if (SUPPORTED_LANGS.includes(queryLang)) {
+              return queryLang;
+            }
+          } catch (err) {
+            // Ignore malformed query string errors
+          }
+
+          try {
+            const savedLang = (localStorage.getItem(LANG_STORAGE_KEY) || "")
+              .toLowerCase()
+              .trim();
+            if (SUPPORTED_LANGS.includes(savedLang)) {
+              return savedLang;
+            }
+          } catch (err) {
+            // Ignore restricted storage contexts
+          }
+
+          return "fr";
+        }
+
+        function showValidationError(errorKey, focusEl) {
+          currentAlertKey = errorKey;
+          errorAlert.textContent = i18n[currentLang][errorKey];
+          errorAlert.classList.remove("d-none");
+          if (focusEl) focusEl.focus();
+        }
+
+        function buildProjectBrief(shouldScroll = false) {
+          currentAlertKey = null;
+          errorAlert.classList.add("d-none");
+          const dict = i18n[currentLang];
+
+          const nameInput = document.getElementById("clientName");
+          const phoneInput = document.getElementById("clientWhatsapp");
+          const detailsInput = document.getElementById("projectDetails");
+
+          const name = nameInput.value.trim();
+          const sector =
+            businessTypeSelect.options[businessTypeSelect.selectedIndex].text;
+          const phone = phoneInput.value.trim();
+          const timelineSelect = document.getElementById("projectTimeline");
+          const timeline =
+            timelineSelect.options[timelineSelect.selectedIndex].text;
+          const details = detailsInput.value.trim();
+
+          const phoneRegex = /^[+\d\s().-]{8,20}$/;
+
+          if (name.length < 2) {
+            showValidationError("err_name", nameInput);
+            return false;
+          }
+          if (!phoneRegex.test(phone)) {
+            showValidationError("err_phone", phoneInput);
+            return false;
+          }
+          if (details.length < 10) {
+            showValidationError("err_details", detailsInput);
+            return false;
+          }
+
+          const briefText =
+            `=== ${dict.brief_header} ===\n` +
+            `${dict.brief_lbl_client} : ${name}\n` +
+            `${dict.brief_lbl_sector} : ${sector}\n` +
+            `${dict.brief_lbl_phone} : ${phone}\n` +
+            `${dict.brief_lbl_timeline} : ${timeline}\n` +
+            `${dict.brief_lbl_details} : ${details}`;
+
+          // Security: textContent prevents XSS injection
+          briefOutput.textContent = briefText;
+
+          const encodedBody = encodeURIComponent(briefText);
+          const subject = encodeURIComponent(
+            `${dict.email_subject_prefix} — ${sector} (${name})`,
+          );
+
+          // Direct WhatsApp Dispatch Link
+          whatsappDispatchBtn.href = `https://wa.me/${NUNLABS_CONFIG.whatsappNumber}?text=${encodedBody}`;
+          // Direct Gmail Web Compose Link
+          gmailDispatchBtn.href = `https://mail.google.com/mail/?view=cm&fs=1&to=${NUNLABS_CONFIG.email}&su=${subject}&body=${encodedBody}`;
+          // Standard mailto fallback
+          defaultMailDispatchBtn.href = `mailto:${NUNLABS_CONFIG.email}?subject=${subject}&body=${encodedBody}`;
+
+          successCard.classList.remove("d-none");
+          if (shouldScroll) {
+            successCard.scrollIntoView({
+              behavior: "smooth",
+              block: "nearest",
+            });
+          }
+          return true;
+        }
+
+        function applyLanguage(lang) {
+          const resolvedLang = SUPPORTED_LANGS.includes(lang) ? lang : "fr";
+          currentLang = resolvedLang;
+          const dict = i18n[resolvedLang];
+          const htmlEl = document.documentElement;
+          htmlEl.lang = resolvedLang;
+          htmlEl.dir = dict.dir;
+          document.title = dict.page_title;
+
+          try {
+            localStorage.setItem(LANG_STORAGE_KEY, resolvedLang);
+          } catch (err) {
+            // Ignore restricted storage contexts
+          }
+
+          langButtons.forEach((btn) => {
+            btn.classList.toggle(
+              "active",
+              btn.getAttribute("data-lang") === resolvedLang,
+            );
+          });
+
+          document.querySelectorAll("[data-i18n]").forEach((el) => {
+            const key = el.getAttribute("data-i18n");
+            if (dict[key]) {
+              el.textContent = dict[key];
+            }
+          });
+
+          // Update input placeholders dynamically
+          document.getElementById("clientName").placeholder = dict.ph_name;
+          document.getElementById("clientWhatsapp").placeholder = dict.ph_phone;
+          document.getElementById("projectDetails").placeholder =
+            dict.ph_details;
+
+          // Re-render active validation alert if visible
+          if (
+            currentAlertKey &&
+            !errorAlert.classList.contains("d-none") &&
+            dict[currentAlertKey]
+          ) {
+            errorAlert.textContent = dict[currentAlertKey];
+          }
+
+          // Sync both copy buttons (including active "Copied!" states)
+          renderCopyBriefButton();
+          renderQuickCopyEmailButton();
+
+          // Re-translate generated brief immediately if currently visible
+          if (!successCard.classList.contains("d-none")) {
+            buildProjectBrief(false);
+          }
+        }
+
+        // Initialize language from ?lang= query parameter or localStorage
+        applyLanguage(getInitialLanguage());
+
+        langButtons.forEach((btn) => {
+          btn.addEventListener("click", () =>
+            applyLanguage(btn.getAttribute("data-lang")),
+          );
+        });
+
+        // Exact In-Page Anchor Scroll Offset + Mobile Collapse Handling
+        document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+          anchor.addEventListener("click", (e) => {
+            const href = anchor.getAttribute("href");
+            if (!href) return;
+
+            if (href === "#") {
+              e.preventDefault();
+              if (
+                mainNavEl &&
+                mainNavEl.classList.contains("show") &&
+                window.bootstrap
+              ) {
+                bootstrap.Collapse.getOrCreateInstance(mainNavEl).hide();
+              }
+              window.scrollTo({ top: 0, behavior: "smooth" });
+              return;
+            }
+
+            const targetEl = document.querySelector(href);
+            if (!targetEl) return;
+
+            e.preventDefault();
+
+            if (
+              mainNavEl &&
+              mainNavEl.classList.contains("show") &&
+              window.bootstrap
+            ) {
+              mainNavEl.addEventListener(
+                "hidden.bs.collapse",
+                () => {
+                  smoothScrollToTarget(targetEl);
+                },
+                { once: true },
+              );
+              const bsCollapse =
+                bootstrap.Collapse.getOrCreateInstance(mainNavEl);
+              bsCollapse.hide();
+            } else {
+              smoothScrollToTarget(targetEl);
+            }
+          });
+        });
+
+        // Adjust initial hash navigation offset on page load
+        if (window.location.hash && window.location.hash.length > 1) {
+          const initialTarget = document.querySelector(window.location.hash);
+          if (initialTarget) {
+            setTimeout(() => smoothScrollToTarget(initialTarget), 60);
+          }
+        }
+
+        // Modal-to-Form Conversion Bridge (hidden.bs.modal Event Lifecycle)
+        document.querySelectorAll(".modal-bridge-btn").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const targetSector = btn.getAttribute("data-sector-value");
+            const parentModalEl = btn.closest(".modal");
+
+            const applySectorAndScroll = () => {
+              if (targetSector && businessTypeSelect) {
+                businessTypeSelect.value = targetSector;
+                businessTypeSelect.dispatchEvent(
+                  new Event("change", { bubbles: true }),
+                );
+                if (!successCard.classList.contains("d-none")) {
+                  buildProjectBrief(false);
+                }
+              }
+              smoothScrollToTarget(inquirySection);
+            };
+
+            if (parentModalEl && window.bootstrap) {
+              parentModalEl.addEventListener(
+                "hidden.bs.modal",
+                applySectorAndScroll,
+                { once: true },
+              );
+              const modalInstance =
+                bootstrap.Modal.getInstance(parentModalEl) ||
+                bootstrap.Modal.getOrCreateInstance(parentModalEl);
+              modalInstance.hide();
+            } else {
+              applySectorAndScroll();
+            }
+          });
+        });
+
+        // Hardware-Accelerated Scroll Reveal via IntersectionObserver
+        const revealEls = document.querySelectorAll(".reveal-on-scroll");
+        if ("IntersectionObserver" in window && revealEls.length > 0) {
+          document.documentElement.classList.add("js-reveal-ready");
+          const revealObserver = new IntersectionObserver(
+            (entries, observer) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add("is-visible");
+                  observer.unobserve(entry.target);
+                }
+              });
+            },
+            {
+              threshold: 0.12,
+            },
+          );
+
+          revealEls.forEach((el) => revealObserver.observe(el));
+        }
+
+        // Form Handling (XSS-Safe + Direct WhatsApp & Gmail Web URLs)
+        leadForm.addEventListener("submit", (e) => {
+          e.preventDefault();
+          buildProjectBrief(true);
+        });
+
+        copyBriefBtn.addEventListener("click", async () => {
+          try {
+            await navigator.clipboard.writeText(briefOutput.textContent);
+            isBriefCopied = true;
+            renderCopyBriefButton();
+            clearTimeout(briefCopyTimer);
+            briefCopyTimer = setTimeout(() => {
+              isBriefCopied = false;
+              renderCopyBriefButton();
+            }, 2000);
+          } catch (err) {
+            alert(briefOutput.textContent);
+          }
+        });
+
+        quickCopyEmailBtn.addEventListener("click", async () => {
+          try {
+            await navigator.clipboard.writeText(NUNLABS_CONFIG.email);
+            isEmailCopied = true;
+            renderQuickCopyEmailButton();
+            clearTimeout(emailCopyTimer);
+            emailCopyTimer = setTimeout(() => {
+              isEmailCopied = false;
+              renderQuickCopyEmailButton();
+            }, 2000);
+          } catch (err) {
+            alert(NUNLABS_CONFIG.email);
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
