@@ -7,12 +7,40 @@
       name="description"
       content="Younes Ben El Malih — Fondateur de Nun-Labs. Conception de systèmes web métiers, portails de commande et tableaux de bord de gestion pour PME."
     />
-    <link rel="canonical" href="https://nun-labs.github.io/studio/" />
+    <link
+      rel="canonical"
+      href="https://nun-labs.github.io/day-3-landing-page/"
+    />
+
+    <!-- Multilingual SEO hreflang Annotations -->
+    <link
+      rel="alternate"
+      hreflang="fr"
+      href="https://nun-labs.github.io/day-3-landing-page/?lang=fr"
+    />
+    <link
+      rel="alternate"
+      hreflang="ar"
+      href="https://nun-labs.github.io/day-3-landing-page/?lang=ar"
+    />
+    <link
+      rel="alternate"
+      hreflang="en"
+      href="https://nun-labs.github.io/day-3-landing-page/?lang=en"
+    />
+    <link
+      rel="alternate"
+      hreflang="x-default"
+      href="https://nun-labs.github.io/day-3-landing-page/"
+    />
 
     <!-- Open Graph & Social Card Metadata (WhatsApp & LinkedIn) -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Nun-Labs" />
-    <meta property="og:url" content="https://nun-labs.github.io/studio/" />
+    <meta
+      property="og:url"
+      content="https://nun-labs.github.io/day-3-landing-page/"
+    />
     <meta
       property="og:title"
       content="Younes Ben El Malih | Nun-Labs — Systèmes Web Métiers"
@@ -23,7 +51,7 @@
     />
     <meta
       property="og:image"
-      content="https://nun-labs.github.io/studio/og-preview.png"
+      content="https://nun-labs.github.io/day-3-landing-page/og-preview.png"
     />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -41,7 +69,7 @@
     />
     <meta
       name="twitter:image"
-      content="https://nun-labs.github.io/studio/og-preview.png"
+      content="https://nun-labs.github.io/day-3-landing-page/og-preview.png"
     />
 
     <!-- Schema.org JSON-LD Structured Data -->
@@ -51,12 +79,12 @@
         "@graph": [
           {
             "@type": "Person",
-            "@id": "https://nun-labs.github.io/studio/#founder",
+            "@id": "https://nun-labs.github.io/day-3-landing-page/#founder",
             "name": "Younes Ben El Malih",
             "alternateName": "يونس بالمليح",
             "jobTitle": "Founder & Business Web Systems Developer",
             "worksFor": {
-              "@id": "https://nun-labs.github.io/studio/#organization"
+              "@id": "https://nun-labs.github.io/day-3-landing-page/#organization"
             },
             "address": {
               "@type": "PostalAddress",
@@ -67,14 +95,14 @@
           },
           {
             "@type": "ProfessionalService",
-            "@id": "https://nun-labs.github.io/studio/#organization",
+            "@id": "https://nun-labs.github.io/day-3-landing-page/#organization",
             "name": "Nun-Labs",
-            "url": "https://nun-labs.github.io/studio/",
-            "logo": "https://nun-labs.github.io/studio/og-preview.png",
-            "image": "https://nun-labs.github.io/studio/og-preview.png",
+            "url": "https://nun-labs.github.io/day-3-landing-page/",
+            "logo": "https://nun-labs.github.io/day-3-landing-page/og-preview.png",
+            "image": "https://nun-labs.github.io/day-3-landing-page/og-preview.png",
             "description": "Ingénierie de systèmes web métiers, portails de commande restauration, tableaux de bord pour cabinets médicaux et architectures Laravel sur mesure pour PME.",
             "founder": {
-              "@id": "https://nun-labs.github.io/studio/#founder"
+              "@id": "https://nun-labs.github.io/day-3-landing-page/#founder"
             },
             "email": "nunlabs.ma@gmail.com",
             "telephone": "+212661200300",
@@ -264,10 +292,10 @@
       @media (prefers-reduced-motion: no-preference) {
         html.js-reveal-ready .reveal-on-scroll {
           opacity: 0;
-          transform: translateY(18px);
+          transform: translateY(28px);
           transition:
-            opacity 0.45s cubic-bezier(0.16, 1, 0.3, 1),
-            transform 0.45s cubic-bezier(0.16, 1, 0.3, 1),
+            opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1),
+            transform 0.6s cubic-bezier(0.16, 1, 0.3, 1),
             border-color 0.22s ease,
             box-shadow 0.22s ease;
         }
@@ -453,6 +481,10 @@
         padding: 0.7rem 0.95rem;
       }
 
+      [dir="rtl"] #clientWhatsapp {
+        text-align: right;
+      }
+
       html[dir="rtl"] .form-select-slate {
         background-position: left 0.95rem center;
         padding-right: 1rem;
@@ -505,6 +537,13 @@
         border: 1px solid var(--border-subtle);
         border-radius: 10px;
         padding: 1rem;
+      }
+
+      @media (max-width: 575.98px) {
+        .summary-actions .btn {
+          width: 100%;
+          justify-content: center;
+        }
       }
     </style>
   </head>
@@ -1093,6 +1132,7 @@
                       <input
                         type="tel"
                         id="clientWhatsapp"
+                        dir="ltr"
                         class="form-control form-control-slate"
                         required
                         placeholder="+212 6XX-XXXXXX"
@@ -1192,7 +1232,7 @@
                     class="small text-light bg-dark p-3 rounded border border-secondary mb-3"
                     style="white-space: pre-wrap; font-family: inherit"
                   ></pre>
-                  <div class="d-flex flex-wrap gap-2">
+                  <div class="d-flex flex-wrap gap-2 summary-actions">
                     <!-- Direct WhatsApp Web / App Dispatch -->
                     <a
                       id="whatsappDispatchBtn"
@@ -1254,10 +1294,10 @@
           class="d-flex flex-column flex-sm-row justify-content-between align-items-center gap-3"
         >
           <p class="small text-slate-muted mb-0">
-            &copy; 2026
-            <strong class="text-light">Younes Ben El Malih</strong> /
-            <span class="brand-accent">Nun-Labs</span>.
-            <span data-i18n="footer_rights">Tous droits réservés.</span>
+            <bdi dir="ltr"
+              >&copy; 2026 <span class="brand-accent">Nun-Labs</span> /
+              <strong class="text-light">Younes Ben El Malih</strong></bdi
+            >. <span data-i18n="footer_rights">Tous droits réservés.</span>
           </p>
 
           <div class="d-flex flex-wrap gap-3">
@@ -1326,17 +1366,21 @@
               </div>
               <div class="d-flex justify-content-between small py-1">
                 <span data-i18n="m1_item1">2x Menu Tajine Signature</span>
-                <span class="fw-bold text-info">180 MAD</span>
+                <span class="fw-bold text-info"
+                  ><bdi dir="ltr">180 MAD</bdi></span
+                >
               </div>
               <div class="d-flex justify-content-between small py-1">
                 <span data-i18n="m1_item2">1x Citronnade Menthe Fraîche</span>
-                <span class="fw-bold text-info">25 MAD</span>
+                <span class="fw-bold text-info"
+                  ><bdi dir="ltr">25 MAD</bdi></span
+                >
               </div>
               <div
                 class="border-top border-secondary mt-2 pt-2 d-flex justify-content-between fw-bold"
               >
                 <span data-i18n="m1_total">Total</span>
-                <span class="brand-accent">205 MAD</span>
+                <span class="brand-accent"><bdi dir="ltr">205 MAD</bdi></span>
               </div>
             </div>
             <p class="small text-slate-muted mb-0" data-i18n="modal1_note">
@@ -1742,19 +1786,21 @@
             btn_copy_brief: "نسخ الملخص",
             copied_feedback: "تم النسخ!",
             footer_rights: "جميع الحقوق محفوظة.",
-            m1_order: "طلب رقم #104",
+            m1_order: 'طلب رقم <bdi dir="ltr">#104</bdi>',
             m1_table: "طاولة 04 • قائمة QR",
-            m1_item1: "2x طاجين خاص (Signature)",
-            m1_item2: "1x عصير ليمون بالنعناع الطازج",
+            m1_item1: '<bdi dir="ltr">2x</bdi> طاجين خاص (Signature)',
+            m1_item2: '<bdi dir="ltr">1x</bdi> عصير ليمون بالنعناع الطازج',
             m1_total: "المجموع",
             modal1_note:
               "يشمل الطلب المباشر عبر رمز QR، شاشة متابعة المطبخ، وتصدير التقارير المالية اليومية.",
             m2_kpi1: "مواعيد اليوم",
             m2_kpi2: "في الانتظار",
             m2_kpi3: "مكتملة",
-            m2_row1: "09:30 — ملف #409 (استشارة طبية)",
+            m2_row1:
+              '<bdi dir="ltr">09:30</bdi> — ملف <bdi dir="ltr">#409</bdi> (استشارة طبية)',
             m2_status1: "مؤكد",
-            m2_row2: "10:15 — ملف #410 (مراقبة)",
+            m2_row2:
+              '<bdi dir="ltr">10:15</bdi> — ملف <bdi dir="ltr">#410</bdi> (مراقبة)',
             m2_status2: "بالاستقبال",
             modal2_note:
               "إدارة الصلاحيات حسب الدور (طبيب / استقبال) مع منع تضارب المواعيد تلقائياً.",
@@ -1768,7 +1814,7 @@
               "بنية PHP 8.3 و Laravel 13 مصممة للاستقرار والسرعة وقابلية التوسع دون قيود.",
             err_name: "يرجى إدخال الاسم الكامل (حرفان على الأقل).",
             err_phone:
-              "يرجى إدخال رقم واتساب أو هاتف صحيح (مثال: +212 6XX-XXXXXX).",
+              'يرجى إدخال رقم واتساب أو هاتف صحيح (مثال: <bdi dir="ltr">+212 6XX-XXXXXX</bdi>).',
             err_details: "يرجى وصف متطلبات مشروعك في 10 أحرف على الأقل.",
             email_subject_prefix: "Nun-Labs — مشروع",
             brief_header: "NUN-LABS — طلب تطوير نظام ويب (AR)",
@@ -1980,11 +2026,11 @@
           return "fr";
         }
 
-        function showValidationError(errorKey, focusEl) {
+        function showValidationError(errorKey, focusEl, shouldFocus = true) {
           currentAlertKey = errorKey;
-          errorAlert.textContent = i18n[currentLang][errorKey];
+          errorAlert.innerHTML = i18n[currentLang][errorKey];
           errorAlert.classList.remove("d-none");
-          if (focusEl) focusEl.focus();
+          if (focusEl && shouldFocus) focusEl.focus();
         }
 
         function buildProjectBrief(shouldScroll = false) {
@@ -2008,15 +2054,15 @@
           const phoneRegex = /^[+\d\s().-]{8,20}$/;
 
           if (name.length < 2) {
-            showValidationError("err_name", nameInput);
+            showValidationError("err_name", nameInput, shouldScroll);
             return false;
           }
           if (!phoneRegex.test(phone)) {
-            showValidationError("err_phone", phoneInput);
+            showValidationError("err_phone", phoneInput, shouldScroll);
             return false;
           }
           if (details.length < 10) {
-            showValidationError("err_details", detailsInput);
+            showValidationError("err_details", detailsInput, shouldScroll);
             return false;
           }
 
@@ -2068,6 +2114,14 @@
             // Ignore restricted storage contexts
           }
 
+          try {
+            const url = new URL(window.location.href);
+            url.searchParams.set("lang", resolvedLang);
+            window.history.replaceState({}, "", url);
+          } catch (err) {
+            // Ignore SecurityError in local file:/// contexts
+          }
+
           langButtons.forEach((btn) => {
             btn.classList.toggle(
               "active",
@@ -2078,8 +2132,13 @@
           document.querySelectorAll("[data-i18n]").forEach((el) => {
             const key = el.getAttribute("data-i18n");
             if (dict[key]) {
-              el.textContent = dict[key];
+              el.innerHTML = dict[key];
             }
+          });
+
+          // Explicitly align select element direction for mixed Arabic/Latin options
+          document.querySelectorAll("#inquiry select").forEach((selectEl) => {
+            selectEl.setAttribute("dir", resolvedLang === "ar" ? "rtl" : "ltr");
           });
 
           // Update input placeholders dynamically
@@ -2094,7 +2153,7 @@
             !errorAlert.classList.contains("d-none") &&
             dict[currentAlertKey]
           ) {
-            errorAlert.textContent = dict[currentAlertKey];
+            errorAlert.innerHTML = dict[currentAlertKey];
           }
 
           // Sync both copy buttons (including active "Copied!" states)
@@ -2181,9 +2240,6 @@
                 businessTypeSelect.dispatchEvent(
                   new Event("change", { bubbles: true }),
                 );
-                if (!successCard.classList.contains("d-none")) {
-                  buildProjectBrief(false);
-                }
               }
               smoothScrollToTarget(inquirySection);
             };
@@ -2219,6 +2275,7 @@
             },
             {
               threshold: 0.12,
+              rootMargin: "0px 0px -60px 0px",
             },
           );
 
@@ -2230,6 +2287,21 @@
           e.preventDefault();
           buildProjectBrief(true);
         });
+
+        // Live Summary Sync on Form Edit
+        document
+          .querySelectorAll(
+            "#inquiry input, #inquiry select, #inquiry textarea",
+          )
+          .forEach((field) => {
+            const syncLiveSummary = () => {
+              if (!successCard.classList.contains("d-none")) {
+                buildProjectBrief(false);
+              }
+            };
+            field.addEventListener("input", syncLiveSummary);
+            field.addEventListener("change", syncLiveSummary);
+          });
 
         copyBriefBtn.addEventListener("click", async () => {
           try {
